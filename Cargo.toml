@@ -32,6 +32,7 @@ all = [
   "adventurer-neutral",
   "avataaars",
   "avataaars-neutral",
+  "bears",
   "big-ears",
   "big-ears-neutral",
   "big-smile",
@@ -98,6 +99,7 @@ adventurer = []
 adventurer-neutral = []
 avataaars = []
 avataaars-neutral = []
+bears = []
 big-ears = []
 big-ears-neutral = []
 big-smile = []

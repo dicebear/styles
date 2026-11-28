@@ -37,6 +37,10 @@
       "types": "./dist/avataaars.min.json",
       "default": "./dist/avataaars.min.json"
     },
+    "./bears.json": {
+      "types": "./dist/bears.min.json",
+      "default": "./dist/bears.min.json"
+    },
     "./big-ears-neutral.json": {
       "types": "./dist/big-ears-neutral.min.json",
       "default": "./dist/big-ears-neutral.min.json"

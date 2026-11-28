@@ -13,6 +13,13 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Added
+
+- **New style: Bears.** A bear from the shoulders up, in one of 32 outfits from
+  hoodie to raincoat. Shading is flat, without gradients. Most faces are
+  friendly. About 6 % of the bears blow a party horn in a cloud of confetti,
+  and the sleeve of the raised arm follows the outfit. CC0 1.0.
+
 ## [11.0.0] - 2026-11-25
 
 ### Added

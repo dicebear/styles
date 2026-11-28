@@ -41,6 +41,14 @@ came from.
 | License | [Free for personal and commercial use](https://avataaars.com/)                        |
 |  Source | [Avataaars](https://avataaars.com/)                                                   |
 
+### Bears
+
+|    File | [src/bears.json](https://github.com/dicebear/styles/blob/main/src/bears.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Bears](https://www.dicebear.com)                                             |
+
 ### Big Ears Neutral
 
 |    File | [src/big-ears-neutral.json](https://github.com/dicebear/styles/blob/main/src/big-ears-neutral.json) |
