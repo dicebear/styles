@@ -198,6 +198,9 @@ pub const SHAPE_GRID: &str = include_str!("src/shape-grid.json");
 #[cfg(feature = "shapes")]
 pub const SHAPES: &str = include_str!("src/shapes.json");
 
+#[cfg(feature = "skyline")]
+pub const SKYLINE: &str = include_str!("src/skyline.json");
+
 #[cfg(feature = "slice")]
 pub const SLICE: &str = include_str!("src/slice.json");
 
@@ -340,6 +343,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "shape-grid" => Some(SHAPE_GRID),
         #[cfg(feature = "shapes")]
         "shapes" => Some(SHAPES),
+        #[cfg(feature = "skyline")]
+        "skyline" => Some(SKYLINE),
         #[cfg(feature = "slice")]
         "slice" => Some(SLICE),
         #[cfg(feature = "sprouts")]
@@ -476,6 +481,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("shape-grid");
     #[cfg(feature = "shapes")]
     v.push("shapes");
+    #[cfg(feature = "skyline")]
+    v.push("skyline");
     #[cfg(feature = "slice")]
     v.push("slice");
     #[cfg(feature = "sprouts")]

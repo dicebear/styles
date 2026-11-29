@@ -217,6 +217,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>shapes</c> avatar style.</summary>
         public static string Shapes => Read("shapes");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>skyline</c> avatar style.</summary>
+        public static string Skyline => Read("skyline");
+
         /// <summary>Raw JSON definition of the DiceBear <c>slice</c> avatar style.</summary>
         public static string Slice => Read("slice");
 
@@ -368,6 +371,8 @@ namespace DiceBear
                     return ShapeGrid;
                 case "shapes":
                     return Shapes;
+                case "skyline":
+                    return Skyline;
                 case "slice":
                     return Slice;
                 case "sprouts":
@@ -459,6 +464,7 @@ namespace DiceBear
                 "shadows",
                 "shape-grid",
                 "shapes",
+                "skyline",
                 "slice",
                 "sprouts",
                 "squircles",

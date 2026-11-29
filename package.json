@@ -225,6 +225,10 @@
       "types": "./dist/shapes.min.json",
       "default": "./dist/shapes.min.json"
     },
+    "./skyline.json": {
+      "types": "./dist/skyline.min.json",
+      "default": "./dist/skyline.min.json"
+    },
     "./slice.json": {
       "types": "./dist/slice.min.json",
       "default": "./dist/slice.min.json"

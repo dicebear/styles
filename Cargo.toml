@@ -79,6 +79,7 @@ all = [
   "shadows",
   "shape-grid",
   "shapes",
+  "skyline",
   "slice",
   "sprouts",
   "squircles",
@@ -145,6 +146,7 @@ rings = []
 shadows = []
 shape-grid = []
 shapes = []
+skyline = []
 slice = []
 sprouts = []
 squircles = []

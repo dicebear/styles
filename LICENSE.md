@@ -417,6 +417,14 @@ came from.
 | License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                   |
 |  Source | [Shapes](https://www.dicebear.com)                                              |
 
+### Skyline
+
+|    File | [src/skyline.json](https://github.com/dicebear/styles/blob/main/src/skyline.json) |
+| ------: | :-------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                              |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                     |
+|  Source | [Skyline](https://www.dicebear.com)                                               |
+
 ### Slice
 
 |    File | [src/slice.json](https://github.com/dicebear/styles/blob/main/src/slice.json) |
