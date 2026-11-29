@@ -401,6 +401,14 @@ came from.
 | License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                     |
 |  Source | [Shadows](https://www.dicebear.com)                                               |
 
+### Shape Face
+
+|    File | [src/shape-face.json](https://github.com/dicebear/styles/blob/main/src/shape-face.json) |
+| ------: | :-------------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                                    |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                           |
+|  Source | [Shape Face](https://www.dicebear.com)                                                  |
+
 ### Shape Grid
 
 |    File | [src/shape-grid.json](https://github.com/dicebear/styles/blob/main/src/shape-grid.json) |

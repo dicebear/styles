@@ -192,6 +192,9 @@ pub const RINGS: &str = include_str!("src/rings.json");
 #[cfg(feature = "shadows")]
 pub const SHADOWS: &str = include_str!("src/shadows.json");
 
+#[cfg(feature = "shape-face")]
+pub const SHAPE_FACE: &str = include_str!("src/shape-face.json");
+
 #[cfg(feature = "shape-grid")]
 pub const SHAPE_GRID: &str = include_str!("src/shape-grid.json");
 
@@ -336,6 +339,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "rings" => Some(RINGS),
         #[cfg(feature = "shadows")]
         "shadows" => Some(SHADOWS),
+        #[cfg(feature = "shape-face")]
+        "shape-face" => Some(SHAPE_FACE),
         #[cfg(feature = "shape-grid")]
         "shape-grid" => Some(SHAPE_GRID),
         #[cfg(feature = "shapes")]
@@ -472,6 +477,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("rings");
     #[cfg(feature = "shadows")]
     v.push("shadows");
+    #[cfg(feature = "shape-face")]
+    v.push("shape-face");
     #[cfg(feature = "shape-grid")]
     v.push("shape-grid");
     #[cfg(feature = "shapes")]

@@ -13,6 +13,13 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Added
+
+- **New style: Shape Face.** A flat, rounded shape with a small face, cut off by
+  the edge of the picture. It comes in from one of eight directions. How far it
+  is shifted and turned and how large it is varies from seed to seed, without
+  fixed steps. There are 15 shapes, 13 pairs of eyes and 12 mouths. CC0 1.0.
+
 ## [11.0.0] - 2026-11-25
 
 ### Added
