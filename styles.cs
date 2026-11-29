@@ -133,6 +133,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>gaze</c> avatar style.</summary>
         public static string Gaze => Read("gaze");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>gaze-3d</c> avatar style.</summary>
+        public static string Gaze3d => Read("gaze-3d");
+
         /// <summary>Raw JSON definition of the DiceBear <c>glass</c> avatar style.</summary>
         public static string Glass => Read("glass");
 
@@ -312,6 +315,8 @@ namespace DiceBear
                     return FunEmoji;
                 case "gaze":
                     return Gaze;
+                case "gaze-3d":
+                    return Gaze3d;
                 case "glass":
                     return Glass;
                 case "glyphs":
@@ -431,6 +436,7 @@ namespace DiceBear
                 "dylan",
                 "fun-emoji",
                 "gaze",
+                "gaze-3d",
                 "glass",
                 "glyphs",
                 "icons",

@@ -13,6 +13,16 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Added
+
+- **New style: Gaze 3D.** A flat 3D variant of Gaze. The eleven shapes are slabs
+  with a visible side, and the two eyes hover in front of them and cast a
+  shadow. There are eleven pairs of eyes and four poses, each facing left or
+  right. When animated, the slab glances to the other side and spins once
+  around, while the eyes float and blink. `turnAnimation`, `hopAnimation`,
+  `lookAnimation`, `hoverAnimation` and `blinkAnimation` switch the parts
+  separately. Hand-authored, CC0 1.0.
+
 ## [11.0.0] - 2026-11-25
 
 ### Added

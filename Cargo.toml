@@ -51,6 +51,7 @@ all = [
   "dylan",
   "fun-emoji",
   "gaze",
+  "gaze-3d",
   "glass",
   "glyphs",
   "icons",
@@ -117,6 +118,7 @@ dogs = []
 dylan = []
 fun-emoji = []
 gaze = []
+gaze-3d = []
 glass = []
 glyphs = []
 icons = []

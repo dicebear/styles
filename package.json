@@ -109,6 +109,10 @@
       "types": "./dist/fun-emoji.min.json",
       "default": "./dist/fun-emoji.min.json"
     },
+    "./gaze-3d.json": {
+      "types": "./dist/gaze-3d.min.json",
+      "default": "./dist/gaze-3d.min.json"
+    },
     "./gaze.json": {
       "types": "./dist/gaze.min.json",
       "default": "./dist/gaze.min.json"

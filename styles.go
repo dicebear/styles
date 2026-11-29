@@ -112,6 +112,9 @@ var FunEmoji string
 //go:embed src/gaze.json
 var Gaze string
 
+//go:embed src/gaze-3d.json
+var Gaze3d string
+
 //go:embed src/glass.json
 var Glass string
 
@@ -282,6 +285,8 @@ func Get(name string) (string, bool) {
 		return FunEmoji, true
 	case "gaze":
 		return Gaze, true
+	case "gaze-3d":
+		return Gaze3d, true
 	case "glass":
 		return Glass, true
 	case "glyphs":
@@ -394,6 +399,7 @@ func All() []string {
 		"dylan",
 		"fun-emoji",
 		"gaze",
+		"gaze-3d",
 		"glass",
 		"glyphs",
 		"icons",
