@@ -193,6 +193,14 @@ came from.
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                             |
 |  Source | [Fun Emoji Set](https://www.figma.com/community/file/968125295144990435)              |
 
+### Gaze 3D
+
+|    File | [src/gaze-3d.json](https://github.com/dicebear/styles/blob/main/src/gaze-3d.json) |
+| ------: | :-------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                              |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                     |
+|  Source | [Gaze 3D](https://www.dicebear.com)                                               |
+
 ### Gaze
 
 |    File | [src/gaze.json](https://github.com/dicebear/styles/blob/main/src/gaze.json) |
