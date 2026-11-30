@@ -55,6 +55,9 @@ var Avataaars string
 //go:embed src/avataaars-neutral.json
 var AvataaarsNeutral string
 
+//go:embed src/bears.json
+var Bears string
+
 //go:embed src/big-ears.json
 var BigEars string
 
@@ -111,6 +114,9 @@ var FunEmoji string
 
 //go:embed src/gaze.json
 var Gaze string
+
+//go:embed src/gaze-3d.json
+var Gaze3d string
 
 //go:embed src/glass.json
 var Glass string
@@ -190,6 +196,9 @@ var Rings string
 //go:embed src/shadows.json
 var Shadows string
 
+//go:embed src/shape-face.json
+var ShapeFace string
+
 //go:embed src/shape-grid.json
 var ShapeGrid string
 
@@ -247,6 +256,8 @@ func Get(name string) (string, bool) {
 		return Avataaars, true
 	case "avataaars-neutral":
 		return AvataaarsNeutral, true
+	case "bears":
+		return Bears, true
 	case "big-ears":
 		return BigEars, true
 	case "big-ears-neutral":
@@ -285,6 +296,8 @@ func Get(name string) (string, bool) {
 		return FunEmoji, true
 	case "gaze":
 		return Gaze, true
+	case "gaze-3d":
+		return Gaze3d, true
 	case "glass":
 		return Glass, true
 	case "glyphs":
@@ -337,6 +350,8 @@ func Get(name string) (string, bool) {
 		return Rings, true
 	case "shadows":
 		return Shadows, true
+	case "shape-face":
+		return ShapeFace, true
 	case "shape-grid":
 		return ShapeGrid, true
 	case "shapes":
@@ -380,6 +395,7 @@ func All() []string {
 		"adventurer-neutral",
 		"avataaars",
 		"avataaars-neutral",
+		"bears",
 		"big-ears",
 		"big-ears-neutral",
 		"big-smile",
@@ -399,6 +415,7 @@ func All() []string {
 		"dylan",
 		"fun-emoji",
 		"gaze",
+		"gaze-3d",
 		"glass",
 		"glyphs",
 		"icons",
@@ -425,6 +442,7 @@ func All() []string {
 		"planets",
 		"rings",
 		"shadows",
+		"shape-face",
 		"shape-grid",
 		"shapes",
 		"skyline",

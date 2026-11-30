@@ -84,8 +84,9 @@ for f in "$TARGET_DIR"/*.json; do
 
   name=$(basename "$f" .json)
 
-  # Convert filename to title: split by -, capitalize each word
-  title=$(echo "$name" | sed 's/-/ /g' | awk '{for(i=1;i<=NF;i++) $i=toupper(substr($i,1,1))substr($i,2)}1')
+  # Convert filename to title: split by -, capitalize each word. A word that
+  # starts with a digit is an abbreviation and goes all caps: gaze-3d -> Gaze 3D.
+  title=$(echo "$name" | sed 's/-/ /g' | awk '{for(i=1;i<=NF;i++) $i=($i ~ /^[0-9]/) ? toupper($i) : toupper(substr($i,1,1))substr($i,2)}1')
 
   license_name=$(jq -r ".meta.license.name // empty" "$f")
   license_url=$(jq -r ".meta.license.url // empty" "$f")

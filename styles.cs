@@ -76,6 +76,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>avataaars-neutral</c> avatar style.</summary>
         public static string AvataaarsNeutral => Read("avataaars-neutral");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>bears</c> avatar style.</summary>
+        public static string Bears => Read("bears");
+
         /// <summary>Raw JSON definition of the DiceBear <c>big-ears</c> avatar style.</summary>
         public static string BigEars => Read("big-ears");
 
@@ -132,6 +135,9 @@ namespace DiceBear
 
         /// <summary>Raw JSON definition of the DiceBear <c>gaze</c> avatar style.</summary>
         public static string Gaze => Read("gaze");
+
+        /// <summary>Raw JSON definition of the DiceBear <c>gaze-3d</c> avatar style.</summary>
+        public static string Gaze3d => Read("gaze-3d");
 
         /// <summary>Raw JSON definition of the DiceBear <c>glass</c> avatar style.</summary>
         public static string Glass => Read("glass");
@@ -211,6 +217,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>shadows</c> avatar style.</summary>
         public static string Shadows => Read("shadows");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>shape-face</c> avatar style.</summary>
+        public static string ShapeFace => Read("shape-face");
+
         /// <summary>Raw JSON definition of the DiceBear <c>shape-grid</c> avatar style.</summary>
         public static string ShapeGrid => Read("shape-grid");
 
@@ -277,6 +286,8 @@ namespace DiceBear
                     return Avataaars;
                 case "avataaars-neutral":
                     return AvataaarsNeutral;
+                case "bears":
+                    return Bears;
                 case "big-ears":
                     return BigEars;
                 case "big-ears-neutral":
@@ -315,6 +326,8 @@ namespace DiceBear
                     return FunEmoji;
                 case "gaze":
                     return Gaze;
+                case "gaze-3d":
+                    return Gaze3d;
                 case "glass":
                     return Glass;
                 case "glyphs":
@@ -367,6 +380,8 @@ namespace DiceBear
                     return Rings;
                 case "shadows":
                     return Shadows;
+                case "shape-face":
+                    return ShapeFace;
                 case "shape-grid":
                     return ShapeGrid;
                 case "shapes":
@@ -417,6 +432,7 @@ namespace DiceBear
                 "adventurer-neutral",
                 "avataaars",
                 "avataaars-neutral",
+                "bears",
                 "big-ears",
                 "big-ears-neutral",
                 "big-smile",
@@ -436,6 +452,7 @@ namespace DiceBear
                 "dylan",
                 "fun-emoji",
                 "gaze",
+                "gaze-3d",
                 "glass",
                 "glyphs",
                 "icons",
@@ -462,6 +479,7 @@ namespace DiceBear
                 "planets",
                 "rings",
                 "shadows",
+                "shape-face",
                 "shape-grid",
                 "shapes",
                 "skyline",

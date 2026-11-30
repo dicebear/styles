@@ -32,6 +32,7 @@ all = [
   "adventurer-neutral",
   "avataaars",
   "avataaars-neutral",
+  "bears",
   "big-ears",
   "big-ears-neutral",
   "big-smile",
@@ -51,6 +52,7 @@ all = [
   "dylan",
   "fun-emoji",
   "gaze",
+  "gaze-3d",
   "glass",
   "glyphs",
   "icons",
@@ -77,6 +79,7 @@ all = [
   "planets",
   "rings",
   "shadows",
+  "shape-face",
   "shape-grid",
   "shapes",
   "skyline",
@@ -99,6 +102,7 @@ adventurer = []
 adventurer-neutral = []
 avataaars = []
 avataaars-neutral = []
+bears = []
 big-ears = []
 big-ears-neutral = []
 big-smile = []
@@ -118,6 +122,7 @@ dogs = []
 dylan = []
 fun-emoji = []
 gaze = []
+gaze-3d = []
 glass = []
 glyphs = []
 icons = []
@@ -144,6 +149,7 @@ pixelbot = []
 planets = []
 rings = []
 shadows = []
+shape-face = []
 shape-grid = []
 shapes = []
 skyline = []

@@ -41,6 +41,14 @@ came from.
 | License | [Free for personal and commercial use](https://avataaars.com/)                        |
 |  Source | [Avataaars](https://avataaars.com/)                                                   |
 
+### Bears
+
+|    File | [src/bears.json](https://github.com/dicebear/styles/blob/main/src/bears.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Bears](https://www.dicebear.com)                                             |
+
 ### Big Ears Neutral
 
 |    File | [src/big-ears-neutral.json](https://github.com/dicebear/styles/blob/main/src/big-ears-neutral.json) |
@@ -184,6 +192,14 @@ came from.
 |  Artist | [Davis Uche](https://www.instagram.com/davedirect3/)                                  |
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                             |
 |  Source | [Fun Emoji Set](https://www.figma.com/community/file/968125295144990435)              |
+
+### Gaze 3D
+
+|    File | [src/gaze-3d.json](https://github.com/dicebear/styles/blob/main/src/gaze-3d.json) |
+| ------: | :-------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                              |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                     |
+|  Source | [Gaze 3D](https://www.dicebear.com)                                               |
 
 ### Gaze
 
@@ -400,6 +416,14 @@ came from.
 |  Artist | [DiceBear](https://www.dicebear.com)                                              |
 | License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                     |
 |  Source | [Shadows](https://www.dicebear.com)                                               |
+
+### Shape Face
+
+|    File | [src/shape-face.json](https://github.com/dicebear/styles/blob/main/src/shape-face.json) |
+| ------: | :-------------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                                    |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                           |
+|  Source | [Shape Face](https://www.dicebear.com)                                                  |
 
 ### Shape Grid
 

@@ -37,6 +37,10 @@
       "types": "./dist/avataaars.min.json",
       "default": "./dist/avataaars.min.json"
     },
+    "./bears.json": {
+      "types": "./dist/bears.min.json",
+      "default": "./dist/bears.min.json"
+    },
     "./big-ears-neutral.json": {
       "types": "./dist/big-ears-neutral.min.json",
       "default": "./dist/big-ears-neutral.min.json"
@@ -108,6 +112,10 @@
     "./fun-emoji.json": {
       "types": "./dist/fun-emoji.min.json",
       "default": "./dist/fun-emoji.min.json"
+    },
+    "./gaze-3d.json": {
+      "types": "./dist/gaze-3d.min.json",
+      "default": "./dist/gaze-3d.min.json"
     },
     "./gaze.json": {
       "types": "./dist/gaze.min.json",
@@ -216,6 +224,10 @@
     "./shadows.json": {
       "types": "./dist/shadows.min.json",
       "default": "./dist/shadows.min.json"
+    },
+    "./shape-face.json": {
+      "types": "./dist/shape-face.min.json",
+      "default": "./dist/shape-face.min.json"
     },
     "./shape-grid.json": {
       "types": "./dist/shape-grid.min.json",
