@@ -225,6 +225,10 @@
       "types": "./dist/shadows.min.json",
       "default": "./dist/shadows.min.json"
     },
+    "./shape-face.json": {
+      "types": "./dist/shape-face.min.json",
+      "default": "./dist/shape-face.min.json"
+    },
     "./shape-grid.json": {
       "types": "./dist/shape-grid.min.json",
       "default": "./dist/shape-grid.min.json"

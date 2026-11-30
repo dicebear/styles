@@ -196,6 +196,9 @@ var Rings string
 //go:embed src/shadows.json
 var Shadows string
 
+//go:embed src/shape-face.json
+var ShapeFace string
+
 //go:embed src/shape-grid.json
 var ShapeGrid string
 
@@ -344,6 +347,8 @@ func Get(name string) (string, bool) {
 		return Rings, true
 	case "shadows":
 		return Shadows, true
+	case "shape-face":
+		return ShapeFace, true
 	case "shape-grid":
 		return ShapeGrid, true
 	case "shapes":
@@ -432,6 +437,7 @@ func All() []string {
 		"planets",
 		"rings",
 		"shadows",
+		"shape-face",
 		"shape-grid",
 		"shapes",
 		"slice",

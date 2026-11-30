@@ -79,6 +79,7 @@ all = [
   "planets",
   "rings",
   "shadows",
+  "shape-face",
   "shape-grid",
   "shapes",
   "slice",
@@ -147,6 +148,7 @@ pixelbot = []
 planets = []
 rings = []
 shadows = []
+shape-face = []
 shape-grid = []
 shapes = []
 slice = []
