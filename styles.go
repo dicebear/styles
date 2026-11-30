@@ -136,6 +136,12 @@ var InitialFace string
 //go:embed src/initials.json
 var Initials string
 
+//go:embed src/jonna.json
+var Jonna string
+
+//go:embed src/jonna-kids.json
+var JonnaKids string
+
 //go:embed src/landscape.json
 var Landscape string
 
@@ -310,6 +316,10 @@ func Get(name string) (string, bool) {
 		return InitialFace, true
 	case "initials":
 		return Initials, true
+	case "jonna":
+		return Jonna, true
+	case "jonna-kids":
+		return JonnaKids, true
 	case "landscape":
 		return Landscape, true
 	case "line-face":
@@ -422,6 +432,8 @@ func All() []string {
 		"identicon",
 		"initial-face",
 		"initials",
+		"jonna",
+		"jonna-kids",
 		"landscape",
 		"line-face",
 		"loops",

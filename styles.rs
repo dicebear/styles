@@ -138,6 +138,12 @@ pub const INITIAL_FACE: &str = include_str!("src/initial-face.json");
 #[cfg(feature = "initials")]
 pub const INITIALS: &str = include_str!("src/initials.json");
 
+#[cfg(feature = "jonna")]
+pub const JONNA: &str = include_str!("src/jonna.json");
+
+#[cfg(feature = "jonna-kids")]
+pub const JONNA_KIDS: &str = include_str!("src/jonna-kids.json");
+
 #[cfg(feature = "landscape")]
 pub const LANDSCAPE: &str = include_str!("src/landscape.json");
 
@@ -312,6 +318,10 @@ pub fn get(name: &str) -> Option<&'static str> {
         "initial-face" => Some(INITIAL_FACE),
         #[cfg(feature = "initials")]
         "initials" => Some(INITIALS),
+        #[cfg(feature = "jonna")]
+        "jonna" => Some(JONNA),
+        #[cfg(feature = "jonna-kids")]
+        "jonna-kids" => Some(JONNA_KIDS),
         #[cfg(feature = "landscape")]
         "landscape" => Some(LANDSCAPE),
         #[cfg(feature = "line-face")]
@@ -456,6 +466,10 @@ pub fn all() -> Vec<&'static str> {
     v.push("initial-face");
     #[cfg(feature = "initials")]
     v.push("initials");
+    #[cfg(feature = "jonna")]
+    v.push("jonna");
+    #[cfg(feature = "jonna-kids")]
+    v.push("jonna-kids");
     #[cfg(feature = "landscape")]
     v.push("landscape");
     #[cfg(feature = "line-face")]

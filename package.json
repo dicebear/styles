@@ -145,6 +145,14 @@
       "types": "./dist/initials.min.json",
       "default": "./dist/initials.min.json"
     },
+    "./jonna-kids.json": {
+      "types": "./dist/jonna-kids.min.json",
+      "default": "./dist/jonna-kids.min.json"
+    },
+    "./jonna.json": {
+      "types": "./dist/jonna.min.json",
+      "default": "./dist/jonna.min.json"
+    },
     "./landscape.json": {
       "types": "./dist/landscape.min.json",
       "default": "./dist/landscape.min.json"
