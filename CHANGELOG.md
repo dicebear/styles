@@ -44,6 +44,12 @@ Versions track the DiceBear release line.
   ways to arrange them. Windows are off by default, `facadeProbability` gives
   them to the towers. CC0 1.0.
 
+### Changed
+
+- **Schema:** Every definition references `@dicebear/schema` 3.1.0 in its
+  `$schema` URL, and every definition validates against it. Apart from that, the
+  styles from 11.0.0 did not change.
+
 ## [11.0.0] - 2026-11-25
 
 ### Added
