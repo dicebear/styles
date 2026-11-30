@@ -57,6 +57,9 @@ pub const AVATAAARS: &str = include_str!("src/avataaars.json");
 #[cfg(feature = "avataaars-neutral")]
 pub const AVATAAARS_NEUTRAL: &str = include_str!("src/avataaars-neutral.json");
 
+#[cfg(feature = "bears")]
+pub const BEARS: &str = include_str!("src/bears.json");
+
 #[cfg(feature = "big-ears")]
 pub const BIG_EARS: &str = include_str!("src/big-ears.json");
 
@@ -113,6 +116,9 @@ pub const FUN_EMOJI: &str = include_str!("src/fun-emoji.json");
 
 #[cfg(feature = "gaze")]
 pub const GAZE: &str = include_str!("src/gaze.json");
+
+#[cfg(feature = "gaze-3d")]
+pub const GAZE_3D: &str = include_str!("src/gaze-3d.json");
 
 #[cfg(feature = "glass")]
 pub const GLASS: &str = include_str!("src/glass.json");
@@ -249,6 +255,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "avataaars" => Some(AVATAAARS),
         #[cfg(feature = "avataaars-neutral")]
         "avataaars-neutral" => Some(AVATAAARS_NEUTRAL),
+        #[cfg(feature = "bears")]
+        "bears" => Some(BEARS),
         #[cfg(feature = "big-ears")]
         "big-ears" => Some(BIG_EARS),
         #[cfg(feature = "big-ears-neutral")]
@@ -287,6 +295,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "fun-emoji" => Some(FUN_EMOJI),
         #[cfg(feature = "gaze")]
         "gaze" => Some(GAZE),
+        #[cfg(feature = "gaze-3d")]
+        "gaze-3d" => Some(GAZE_3D),
         #[cfg(feature = "glass")]
         "glass" => Some(GLASS),
         #[cfg(feature = "glyphs")]
@@ -387,6 +397,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("avataaars");
     #[cfg(feature = "avataaars-neutral")]
     v.push("avataaars-neutral");
+    #[cfg(feature = "bears")]
+    v.push("bears");
     #[cfg(feature = "big-ears")]
     v.push("big-ears");
     #[cfg(feature = "big-ears-neutral")]
@@ -425,6 +437,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("fun-emoji");
     #[cfg(feature = "gaze")]
     v.push("gaze");
+    #[cfg(feature = "gaze-3d")]
+    v.push("gaze-3d");
     #[cfg(feature = "glass")]
     v.push("glass");
     #[cfg(feature = "glyphs")]
