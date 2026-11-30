@@ -610,35 +610,6 @@
             }
           ]
         },
-        "blade": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m10 21 12-9 30 44v50H10z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "4",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m24 18.48 26 38.14V104H24z",
-                "fill": "#ffffff"
-              }
-            }
-          ]
-        },
         "butterfly": {
           "elements": [
             {
@@ -1085,7 +1056,7 @@
             }
           ]
         },
-        "slant": {
+        "slope": {
           "elements": [
             {
               "name": "path",
@@ -1189,6 +1160,35 @@
               "type": "component",
               "attributes": {
                 "transform": "translate(26 34)"
+              }
+            }
+          ]
+        },
+        "wedge": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 21 12-9 30 44v50H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m24 18.48 26 38.14V104H24z",
+                "fill": "#ffffff"
               }
             }
           ]

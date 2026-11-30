@@ -203,6 +203,161 @@
           ],
           "weight": 1
         },
+        "medium": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(0 -5)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M19 214v-8c0-24 11-33 32-39l30.6-10c5.4-1.6 8.4-6 8.4-13v-26l41-20v46c0 7 1.4 11 5.4 13l24.6 9c21 6 30 18 30 40v8Z",
+                    "fill": {
+                      "type": "color",
+                      "name": "skin"
+                    }
+                  }
+                },
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "m90 110 41-12v40c-8 19-30 21-41 11Z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                },
+                {
+                  "name": "clothes",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10 120)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "head",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(50 30)"
+              }
+            },
+            {
+              "name": "details",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(62 80)"
+              }
+            },
+            {
+              "name": "facialHair",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(56 70)"
+              }
+            },
+            {
+              "name": "mouth",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(74 104)"
+              }
+            },
+            {
+              "name": "nose",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(78 82)"
+              }
+            },
+            {
+              "name": "eyes",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(68 76)"
+              }
+            },
+            {
+              "name": "eyebrows",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(68 66)"
+              }
+            },
+            {
+              "name": "glasses",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(60 70)"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M129.4 86c1.6-6.4 13.6-6 13.6 5s-9 15.4-14 12.4Z",
+                "fill": {
+                  "type": "color",
+                  "name": "skin"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M131 84.5c5-3.5 12-1.5 12 6.5 0 9-7 13.5-13 12.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M136.5 89.5c-3.5-.5-5 2.5-3.5 6.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "earrings",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(126 84)"
+              }
+            },
+            {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(120 56)"
+              }
+            }
+          ],
+          "weight": 2
+        },
         "slim": {
           "elements": [
             {
@@ -357,161 +512,6 @@
             }
           ],
           "weight": 1
-        },
-        "standard": {
-          "elements": [
-            {
-              "name": "g",
-              "type": "element",
-              "attributes": {
-                "transform": "translate(0 -5)"
-              },
-              "children": [
-                {
-                  "name": "path",
-                  "type": "element",
-                  "attributes": {
-                    "d": "M19 214v-8c0-24 11-33 32-39l30.6-10c5.4-1.6 8.4-6 8.4-13v-26l41-20v46c0 7 1.4 11 5.4 13l24.6 9c21 6 30 18 30 40v8Z",
-                    "fill": {
-                      "type": "color",
-                      "name": "skin"
-                    }
-                  }
-                },
-                {
-                  "name": "path",
-                  "type": "element",
-                  "attributes": {
-                    "d": "m90 110 41-12v40c-8 19-30 21-41 11Z",
-                    "fill": {
-                      "type": "color",
-                      "name": "ink"
-                    },
-                    "opacity": ".14"
-                  }
-                },
-                {
-                  "name": "clothes",
-                  "type": "component",
-                  "attributes": {
-                    "transform": "translate(10 120)"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "head",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(50 30)"
-              }
-            },
-            {
-              "name": "details",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(62 80)"
-              }
-            },
-            {
-              "name": "facialHair",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(56 70)"
-              }
-            },
-            {
-              "name": "mouth",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(74 104)"
-              }
-            },
-            {
-              "name": "nose",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(78 82)"
-              }
-            },
-            {
-              "name": "eyes",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(68 76)"
-              }
-            },
-            {
-              "name": "eyebrows",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(68 66)"
-              }
-            },
-            {
-              "name": "glasses",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(60 70)"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M129.4 86c1.6-6.4 13.6-6 13.6 5s-9 15.4-14 12.4Z",
-                "fill": {
-                  "type": "color",
-                  "name": "skin"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M131 84.5c5-3.5 12-1.5 12 6.5 0 9-7 13.5-13 12.5",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "3",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M136.5 89.5c-3.5-.5-5 2.5-3.5 6.5",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "earrings",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
-              }
-            }
-          ],
-          "weight": 2
         }
       }
     },
@@ -4817,56 +4817,6 @@
       "height": 50,
       "probability": 40,
       "variants": {
-        "age": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m55.8 9.4 4-1.2m-4 4.4 4.2.8",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "1.9",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M17.6 17.6c2 1.2 4.4 1.2 6.4.2m18 .2c2.4 1.4 5 1.4 7.2.2",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "1.9",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M48.6 28.6c2 2.4 2.4 6 1.4 9",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "1.9",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            }
-          ],
-          "weight": 0.8
-        },
         "birthmark": {
           "elements": [
             {
@@ -4930,6 +4880,56 @@
               }
             }
           ]
+        },
+        "fineLines": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m55.8 9.4 4-1.2m-4 4.4 4.2.8",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.9",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M17.6 17.6c2 1.2 4.4 1.2 6.4.2m18 .2c2.4 1.4 5 1.4 7.2.2",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.9",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M48.6 28.6c2 2.4 2.4 6 1.4 9",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.9",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.8
         },
         "freckles": {
           "elements": [
@@ -5473,170 +5473,6 @@
       "width": 50,
       "height": 24,
       "variants": {
-        "almond": {
-          "elements": [
-            {
-              "name": "defs",
-              "type": "element",
-              "children": [
-                {
-                  "name": "clipPath",
-                  "type": "element",
-                  "attributes": {
-                    "id": "jonnaAlmondA"
-                  },
-                  "children": [
-                    {
-                      "name": "path",
-                      "type": "element",
-                      "attributes": {
-                        "d": "M19.95 15.3c-2.32-8.45-13.17-7.77-15.5-2.25 2.64 5.69 12.87 5.01 15.5 2.25"
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M19.95 15.3c-2.32-8.45-13.17-7.77-15.5-2.25 2.64 5.69 12.87 5.01 15.5 2.25",
-                "fill": "#fff6ec"
-              }
-            },
-            {
-              "name": "g",
-              "type": "element",
-              "attributes": {
-                "clip-path": "url(#jonnaAlmondA)"
-              },
-              "children": [
-                {
-                  "name": "ellipse",
-                  "type": "element",
-                  "attributes": {
-                    "cx": "12.2",
-                    "cy": "13.93",
-                    "rx": "3.88",
-                    "ry": "4.63",
-                    "fill": {
-                      "type": "color",
-                      "name": "ink"
-                    }
-                  }
-                },
-                {
-                  "name": "circle",
-                  "type": "element",
-                  "attributes": {
-                    "cx": "11.04",
-                    "cy": "12.48",
-                    "r": "1.31",
-                    "fill": "#ffffff"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M19.95 15.3c-2.32-8.45-13.17-7.77-15.5-2.25",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "3",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "defs",
-              "type": "element",
-              "children": [
-                {
-                  "name": "clipPath",
-                  "type": "element",
-                  "attributes": {
-                    "id": "jonnaAlmondB"
-                  },
-                  "children": [
-                    {
-                      "name": "path",
-                      "type": "element",
-                      "attributes": {
-                        "d": "M31.05 15.3c2.33-8.45 13.18-7.77 15.5-2.25-2.63 5.69-12.86 5.01-15.5 2.25"
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M31.05 15.3c2.33-8.45 13.18-7.77 15.5-2.25-2.63 5.69-12.86 5.01-15.5 2.25",
-                "fill": "#fff6ec"
-              }
-            },
-            {
-              "name": "g",
-              "type": "element",
-              "attributes": {
-                "clip-path": "url(#jonnaAlmondB)"
-              },
-              "children": [
-                {
-                  "name": "ellipse",
-                  "type": "element",
-                  "attributes": {
-                    "cx": "38.8",
-                    "cy": "13.93",
-                    "rx": "3.88",
-                    "ry": "4.63",
-                    "fill": {
-                      "type": "color",
-                      "name": "ink"
-                    }
-                  }
-                },
-                {
-                  "name": "circle",
-                  "type": "element",
-                  "attributes": {
-                    "cx": "37.64",
-                    "cy": "12.48",
-                    "r": "1.31",
-                    "fill": "#ffffff"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M31.05 15.3c2.33-8.45 13.18-7.77 15.5-2.25",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "3",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            }
-          ],
-          "weight": 1.4,
-          "tags": [
-            "mood:positive"
-          ]
-        },
         "aside": {
           "elements": [
             {
@@ -6393,6 +6229,170 @@
             }
           ],
           "weight": 1.6,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "tapered": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "jonnaTaperedA"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M19.95 15.3c-2.32-8.45-13.17-7.77-15.5-2.25 2.64 5.69 12.87 5.01 15.5 2.25"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M19.95 15.3c-2.32-8.45-13.17-7.77-15.5-2.25 2.64 5.69 12.87 5.01 15.5 2.25",
+                "fill": "#fff6ec"
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#jonnaTaperedA)"
+              },
+              "children": [
+                {
+                  "name": "ellipse",
+                  "type": "element",
+                  "attributes": {
+                    "cx": "12.2",
+                    "cy": "13.93",
+                    "rx": "3.88",
+                    "ry": "4.63",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    }
+                  }
+                },
+                {
+                  "name": "circle",
+                  "type": "element",
+                  "attributes": {
+                    "cx": "11.04",
+                    "cy": "12.48",
+                    "r": "1.31",
+                    "fill": "#ffffff"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M19.95 15.3c-2.32-8.45-13.17-7.77-15.5-2.25",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "jonnaTaperedB"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M31.05 15.3c2.33-8.45 13.18-7.77 15.5-2.25-2.63 5.69-12.86 5.01-15.5 2.25"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M31.05 15.3c2.33-8.45 13.18-7.77 15.5-2.25-2.63 5.69-12.86 5.01-15.5 2.25",
+                "fill": "#fff6ec"
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#jonnaTaperedB)"
+              },
+              "children": [
+                {
+                  "name": "ellipse",
+                  "type": "element",
+                  "attributes": {
+                    "cx": "38.8",
+                    "cy": "13.93",
+                    "rx": "3.88",
+                    "ry": "4.63",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    }
+                  }
+                },
+                {
+                  "name": "circle",
+                  "type": "element",
+                  "attributes": {
+                    "cx": "37.64",
+                    "cy": "12.48",
+                    "r": "1.31",
+                    "fill": "#ffffff"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M31.05 15.3c2.33-8.45 13.18-7.77 15.5-2.25",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 1.4,
           "tags": [
             "mood:positive"
           ]
@@ -7687,235 +7687,6 @@
           "weight": 0.6,
           "tags": [
             "hairLength:short"
-          ]
-        },
-        "bantuKnots": {
-          "elements": [
-            {
-              "name": "bust",
-              "type": "component"
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M70 75.5c-.8 3.9-4.6 3.9-4.6-1.5C64.6 50 80 37.2 100 37.2c21 0 33.6 14.8 33.4 36.8l-.4 10-.5 9.4c0 3.6-8.5 3.6-8.5-.8l-.2-22.6c-6.8-7-13.8-9-23.8-9-12 0-26 2-30 14.5",
-                "fill": {
-                  "type": "color",
-                  "name": "hair"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M75 61c2-7 5-11 9-14.4m7 14c.4-6.6 1.6-11 3.6-14.6m14 15.6c.4-6.6.4-10.6-.2-15.2M122 67c1.4-7 1.4-11-.4-15.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "skin"
-                },
-                "stroke-width": "1.8",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "67",
-                "cy": "53",
-                "r": "8.4",
-                "fill": {
-                  "type": "color",
-                  "name": "hair"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M63.47 55.52c1.85-7.56 8.57-5.88 6.55 0",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "81",
-                "cy": "38",
-                "r": "9",
-                "fill": {
-                  "type": "color",
-                  "name": "hair"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M77.22 40.7c1.98-8.1 9.18-6.3 7.02 0",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "100",
-                "cy": "31.4",
-                "r": "9.4",
-                "fill": {
-                  "type": "color",
-                  "name": "hair"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M96.05 34.22c2.07-8.46 9.59-6.58 7.33 0",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "118.6",
-                "cy": "37",
-                "r": "9",
-                "fill": {
-                  "type": "color",
-                  "name": "hair"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M114.82 39.7c1.98-8.1 9.18-6.3 7.02 0",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "132",
-                "cy": "53",
-                "r": "8.4",
-                "fill": {
-                  "type": "color",
-                  "name": "hair"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M128.47 55.52c1.85-7.56 8.57-5.88 6.55 0",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M129.4 86c1.6-6.4 13.6-6 13.6 5s-9 15.4-14 12.4Z",
-                "fill": {
-                  "type": "color",
-                  "name": "skin"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M131 84.5c5-3.5 12-1.5 12 6.5 0 9-7 13.5-13 12.5",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "3",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M136.5 89.5c-3.5-.5-5 2.5-3.5 6.5",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "earrings",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
-              }
-            }
           ]
         },
         "beanie": {
@@ -9228,6 +8999,235 @@
             "headwear:cap"
           ]
         },
+        "coiledKnots": {
+          "elements": [
+            {
+              "name": "bust",
+              "type": "component"
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M70 75.5c-.8 3.9-4.6 3.9-4.6-1.5C64.6 50 80 37.2 100 37.2c21 0 33.6 14.8 33.4 36.8l-.4 10-.5 9.4c0 3.6-8.5 3.6-8.5-.8l-.2-22.6c-6.8-7-13.8-9-23.8-9-12 0-26 2-30 14.5",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M75 61c2-7 5-11 9-14.4m7 14c.4-6.6 1.6-11 3.6-14.6m14 15.6c.4-6.6.4-10.6-.2-15.2M122 67c1.4-7 1.4-11-.4-15.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "skin"
+                },
+                "stroke-width": "1.8",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "67",
+                "cy": "53",
+                "r": "8.4",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M63.47 55.52c1.85-7.56 8.57-5.88 6.55 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "81",
+                "cy": "38",
+                "r": "9",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M77.22 40.7c1.98-8.1 9.18-6.3 7.02 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "100",
+                "cy": "31.4",
+                "r": "9.4",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M96.05 34.22c2.07-8.46 9.59-6.58 7.33 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "118.6",
+                "cy": "37",
+                "r": "9",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M114.82 39.7c1.98-8.1 9.18-6.3 7.02 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "132",
+                "cy": "53",
+                "r": "8.4",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M128.47 55.52c1.85-7.56 8.57-5.88 6.55 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M129.4 86c1.6-6.4 13.6-6 13.6 5s-9 15.4-14 12.4Z",
+                "fill": {
+                  "type": "color",
+                  "name": "skin"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M131 84.5c5-3.5 12-1.5 12 6.5 0 9-7 13.5-13 12.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M136.5 89.5c-3.5-.5-5 2.5-3.5 6.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "earrings",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(126 84)"
+              }
+            },
+            {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(120 56)"
+              }
+            }
+          ]
+        },
         "cornrows": {
           "elements": [
             {
@@ -9948,6 +9948,118 @@
             "headwear:headband"
           ]
         },
+        "headscarf": {
+          "elements": [
+            {
+              "name": "bust",
+              "type": "component"
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M101 24c-31 0-48 23-47 58 .6 22 3 38 0 54-3 12-12 18-23 22-14 5-21 20-21 42v16h189v-16c0-22-8-38-22-43-12-4.4-22-9-25-19-5-14-2-34-2-54-1-36-19-60-49-60",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "head",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(50 30)"
+              }
+            },
+            {
+              "name": "details",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(62 80)"
+              }
+            },
+            {
+              "name": "mouth",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(74 104)"
+              }
+            },
+            {
+              "name": "nose",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(78 82)"
+              }
+            },
+            {
+              "name": "eyes",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(68 76)"
+              }
+            },
+            {
+              "name": "eyebrows",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(68 66)"
+              }
+            },
+            {
+              "name": "glasses",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(60 70)"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M66.2 77H62c-4-33 14-49 39-49 29 0 45 22 44 56v58h-26.4c4.4-18 7.8-36 7.8-54 0-20-12.4-30.4-28.8-30.4C82 57.6 70.4 62 66.2 77",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M60 146c16 12 48 18 82 6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.6",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M142 152c-20 16-50 25-84 26m92-34c0 17-10 35-26 45",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.6",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "tags": [
+            "headwear:headscarf"
+          ]
+        },
         "headwrap": {
           "elements": [
             {
@@ -10141,118 +10253,6 @@
           ],
           "tags": [
             "hairLength:short"
-          ]
-        },
-        "hijab": {
-          "elements": [
-            {
-              "name": "bust",
-              "type": "component"
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M101 24c-31 0-48 23-47 58 .6 22 3 38 0 54-3 12-12 18-23 22-14 5-21 20-21 42v16h189v-16c0-22-8-38-22-43-12-4.4-22-9-25-19-5-14-2-34-2-54-1-36-19-60-49-60",
-                "fill": {
-                  "type": "color",
-                  "name": "headwear"
-                }
-              }
-            },
-            {
-              "name": "head",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(50 30)"
-              }
-            },
-            {
-              "name": "details",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(62 80)"
-              }
-            },
-            {
-              "name": "mouth",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(74 104)"
-              }
-            },
-            {
-              "name": "nose",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(78 82)"
-              }
-            },
-            {
-              "name": "eyes",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(68 76)"
-              }
-            },
-            {
-              "name": "eyebrows",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(68 66)"
-              }
-            },
-            {
-              "name": "glasses",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(60 70)"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M66.2 77H62c-4-33 14-49 39-49 29 0 45 22 44 56v58h-26.4c4.4-18 7.8-36 7.8-54 0-20-12.4-30.4-28.8-30.4C82 57.6 70.4 62 66.2 77",
-                "fill": {
-                  "type": "color",
-                  "name": "headwear"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M60 146c16 12 48 18 82 6",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.6",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M142 152c-20 16-50 25-84 26m92-34c0 17-10 35-26 45",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.6",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            }
-          ],
-          "tags": [
-            "headwear:headscarf"
           ]
         },
         "locs": {

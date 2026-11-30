@@ -32,7 +32,7 @@ Versions track the DiceBear release line.
   aids and eight skin tones. `minContrast` keeps neighboring colors apart, so
   the style needs DiceBear 11.1. Hand-authored, CC0 1.0.
 - **New style: Jonna Kids.** Children in the look of Jonna, with their own
-  proportions, faces and clothes. There are 48 hairstyles and head coverings and
+  proportions, faces and clothes. There are 47 hairstyles and head coverings and
   27 outfits. Like Jonna, it needs DiceBear 11.1. Hand-authored, CC0 1.0.
 - **New style: Shape Face.** A flat, rounded shape with a small face, cut off by
   the edge of the picture. It comes in from one of eight directions. How far it

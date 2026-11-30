@@ -1,6 +1,6 @@
 {
   "$schema": "https://cdn.hopjs.net/npm/@dicebear/schema@3.0.0/dist/definition.min.json",
-  "$comment": "Exported by DiceBear Studio for Figma. https://www.figma.com/community/plugin/1005765655729342787",
+  "$comment": "Hand-authored definition (no Figma source).",
   "meta": {
     "license": {
       "name": "CC0 1.0",
@@ -41,7 +41,23 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M5.8 14.1a4.8 4.8 0 0 1 8.4 0m11.6 0a4.8 4.8 0 0 1 8.4 0",
+                "d": "M5.8 14.1a4.8 4.8 0 0 1 8.4 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3.2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M25.8 14.1a4.8 4.8 0 0 1 8.4 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -62,7 +78,23 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M5.8 10.9a4.8 4.8 0 0 0 8.4 0m11.6 0a4.8 4.8 0 0 0 8.4 0",
+                "d": "M5.8 10.9a4.8 4.8 0 0 0 8.4 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3.2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M25.8 10.9a4.8 4.8 0 0 0 8.4 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -77,10 +109,29 @@
         "bars": {
           "elements": [
             {
-              "name": "path",
+              "name": "rect",
               "type": "element",
               "attributes": {
-                "d": "M11.8 10.1a1.8 1.8 0 0 0-3.6 0v4.8a1.8 1.8 0 0 0 3.6 0zm20 0a1.8 1.8 0 0 0-3.6 0v4.8a1.8 1.8 0 0 0 3.6 0z",
+                "x": "8.2",
+                "y": "8.3",
+                "width": "3.6",
+                "height": "8.4",
+                "rx": "1.8",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "rect",
+              "type": "element",
+              "attributes": {
+                "x": "28.2",
+                "y": "8.3",
+                "width": "3.6",
+                "height": "8.4",
+                "rx": "1.8",
                 "fill": {
                   "type": "color",
                   "name": "ink"
@@ -151,7 +202,23 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M6.8 7.6q3.2-2.7 6.4 0m13.6 0q3.2-2.7 6.4 0",
+                "d": "M6.8 7.6q3.2-2.7 6.4 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M26.8 7.6q3.2-2.7 6.4 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -167,10 +234,29 @@
         "calm": {
           "elements": [
             {
-              "name": "path",
+              "name": "rect",
               "type": "element",
               "attributes": {
-                "d": "M12.4 10.9H7.6a1.6 1.6 0 0 0 0 3.2h4.8a1.6 1.6 0 1 0 0-3.2m20 0h-4.8a1.6 1.6 0 0 0 0 3.2h4.8a1.6 1.6 0 1 0 0-3.2",
+                "x": "6",
+                "y": "10.9",
+                "width": "8",
+                "height": "3.2",
+                "rx": "1.6",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "rect",
+              "type": "element",
+              "attributes": {
+                "x": "26",
+                "y": "10.9",
+                "width": "8",
+                "height": "3.2",
+                "rx": "1.6",
                 "fill": {
                   "type": "color",
                   "name": "ink"
@@ -277,7 +363,23 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "m7 9.1 6 3.4-6 3.4m26-6.8-6 3.4 6 3.4",
+                "d": "m7 9.1 6 3.4-6 3.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3.2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m33 9.1-6 3.4 6 3.4",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -343,6 +445,7 @@
               "type": "element",
               "attributes": {
                 "d": "M25.8 14.1a4.8 4.8 0 0 1 8.4 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -389,7 +492,23 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "m6.8 8.4 6.4-2.6m13.6 0 6.4 2.6",
+                "d": "m6.8 8.4 6.4-2.6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.6",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m26.8 5.8 6.4 2.6",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -460,6 +579,7 @@
               "type": "element",
               "attributes": {
                 "d": "M5.6 8a9.4 9.4 0 0 0 16.8 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -481,6 +601,7 @@
               "type": "element",
               "attributes": {
                 "d": "M8 8.6a3 3 0 0 0 6 0 3 3 0 0 0 6 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -502,6 +623,7 @@
               "type": "element",
               "attributes": {
                 "d": "M10.8 9.4a4.4 4.4 0 0 0 6.4 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -519,10 +641,14 @@
         "flat": {
           "elements": [
             {
-              "name": "path",
+              "name": "rect",
               "type": "element",
               "attributes": {
-                "d": "M17.4 8.4h-6.8a1.6 1.6 0 0 0 0 3.2h6.8a1.6 1.6 0 1 0 0-3.2",
+                "x": "9",
+                "y": "8.4",
+                "width": "10",
+                "height": "3.2",
+                "rx": "1.6",
                 "fill": {
                   "type": "color",
                   "name": "ink"
@@ -538,6 +664,7 @@
               "type": "element",
               "attributes": {
                 "d": "M9 12a6.6 6.6 0 0 1 10 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -559,7 +686,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M7.8 7.4h12.4a6.8 6.8 0 0 1-1.82 4.67A6 6 0 0 1 14 14c-1.64 0-3.22-.7-4.38-1.93A6.8 6.8 0 0 1 7.8 7.4Z",
+                "d": "M7.8 7.4h12.4a6.2 6.6 0 0 1-12.4 0Z",
                 "fill": {
                   "type": "color",
                   "name": "ink"
@@ -616,10 +743,14 @@
         "short": {
           "elements": [
             {
-              "name": "path",
+              "name": "rect",
               "type": "element",
               "attributes": {
-                "d": "M15.4 8.4h-2.8a1.6 1.6 0 0 0 0 3.2h2.8a1.6 1.6 0 1 0 0-3.2",
+                "x": "11",
+                "y": "8.4",
+                "width": "6",
+                "height": "3.2",
+                "rx": "1.6",
                 "fill": {
                   "type": "color",
                   "name": "ink"
@@ -636,6 +767,7 @@
               "type": "element",
               "attributes": {
                 "d": "M8.6 8.8a6.8 6.8 0 0 0 10.8 0",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -657,6 +789,7 @@
               "type": "element",
               "attributes": {
                 "d": "M9.4 11q7 .6 9.6-3",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -678,6 +811,7 @@
               "type": "element",
               "attributes": {
                 "d": "M7.4 10.8q2.2-3.6 4.4-.8t4.4 0 4.4-.8",
+                "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
@@ -870,7 +1004,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M19 44.9A30.9 30.9 0 0 1 49.9 14h.2A30.9 30.9 0 0 1 81 44.9V79a7 7 0 0 1-7 7H26a7 7 0 0 1-7-7z",
+                "d": "M19 44.9A30.9 30.9 0 0 1 49.9 14h.2A30.9 30.9 0 0 1 81 44.9V79a7 7 0 0 1-7 7H26a7 7 0 0 1-7-7Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -885,7 +1019,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M13 30a8 8 0 0 1 8-8h58a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H21a8 8 0 0 1-8-8z",
+                "d": "M13 30a8 8 0 0 1 8-8h58a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H21a8 8 0 0 1-8-8Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -947,7 +1081,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M18 23a5 5 0 0 1 5-5h27a32 32 0 1 1-32 32z",
+                "d": "M18 23a5 5 0 0 1 5-5h27a32 32 0 0 1 32 32 32 32 0 0 1-32 32 32 32 0 0 1-32-32Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -962,7 +1096,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M45.5 13.6a9 9 0 0 1 9 0l24.77 14.3a9 9 0 0 1 4.5 7.8v28.6a9 9 0 0 1-4.5 7.8L54.5 86.4a9 9 0 0 1-9 0L20.73 72.1a9 9 0 0 1-4.5-7.8V35.7a9 9 0 0 1 4.5-7.8z",
+                "d": "M45.5 13.6a9 9 0 0 1 9 0l24.77 14.3a9 9 0 0 1 4.5 7.8v28.6a9 9 0 0 1-4.5 7.8L54.5 86.4a9 9 0 0 1-9 0L20.73 72.1a9 9 0 0 1-4.5-7.8V35.7a9 9 0 0 1 4.5-7.8Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -977,7 +1111,22 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M17 63a46 46 0 0 1 46-46h14a6 6 0 0 1 6 6v14a46 46 0 0 1-46 46H23a6 6 0 0 1-6-6z",
+                "d": "M17 63a46 46 0 0 1 46-46h14a6 6 0 0 1 6 6v14a46 46 0 0 1-46 46H23a6 6 0 0 1-6-6Z",
+                "fill": {
+                  "type": "color",
+                  "name": "body"
+                }
+              }
+            }
+          ]
+        },
+        "parallelogram": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M19.79 28.49a10 10 0 0 1 9.54-6.99h53.03a10 10 0 0 1 9.53 13.01l-11.68 37a10 10 0 0 1-9.54 6.99H17.64a10 10 0 0 1-9.53-13.01Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -992,7 +1141,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M44.71 12.84a9 9 0 0 1 10.58 0L83.7 33.49a9 9 0 0 1 3.27 10.06l-10.85 33.4a9 9 0 0 1-8.56 6.22H32.44a9 9 0 0 1-8.56-6.22l-10.85-33.4a9 9 0 0 1 3.27-10.06z",
+                "d": "M44.71 12.84a9 9 0 0 1 10.58 0L83.7 33.49a9 9 0 0 1 3.27 10.06l-10.85 33.4a9 9 0 0 1-8.56 6.22H32.44a9 9 0 0 1-8.56-6.22l-10.85-33.4a9 9 0 0 1 3.27-10.06Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -1007,7 +1156,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M9 49.9A27.9 27.9 0 0 1 36.9 22h26.2A27.9 27.9 0 0 1 91 49.9v.2A27.9 27.9 0 0 1 63.1 78H36.9A27.9 27.9 0 0 1 9 50.1z",
+                "d": "M9 49.9A27.9 27.9 0 0 1 36.9 22h26.2A27.9 27.9 0 0 1 91 49.9v.2A27.9 27.9 0 0 1 63.1 78H36.9A27.9 27.9 0 0 1 9 50.1Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -1022,22 +1171,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M17 65a48 48 0 0 1 48-48h11a7 7 0 0 1 7 7v52a7 7 0 0 1-7 7H24a7 7 0 0 1-7-7z",
-                "fill": {
-                  "type": "color",
-                  "name": "body"
-                }
-              }
-            }
-          ]
-        },
-        "slant": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M19.79 28.49a10 10 0 0 1 9.54-6.99h53.03a10 10 0 0 1 9.53 13.01l-11.68 37a10 10 0 0 1-9.54 6.99H17.64a10 10 0 0 1-9.53-13.01z",
+                "d": "M17 65a48 48 0 0 1 48-48h11a7 7 0 0 1 7 7v52a7 7 0 0 1-7 7H24a7 7 0 0 1-7-7Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -1052,7 +1186,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M18 26a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8H26a8 8 0 0 1-8-8z",
+                "d": "M18 26a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8H26a8 8 0 0 1-8-8Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -1067,7 +1201,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M37.01 11.5a15 15 0 0 1 25.98 0L89.84 58a15 15 0 0 1-12.99 22.5h-53.7A15 15 0 0 1 10.16 58z",
+                "d": "M37.01 11.5a15 15 0 0 1 25.98 0L89.84 58a15 15 0 0 1-12.99 22.5h-53.7A15 15 0 0 1 10.16 58Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
@@ -1082,7 +1216,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M20.97 27.2a9 9 0 0 1 8.55-6.2h40.96a9 9 0 0 1 8.55 6.2l13.1 40A9 9 0 0 1 83.58 79H16.42a9 9 0 0 1-8.55-11.8z",
+                "d": "M20.97 27.2a9 9 0 0 1 8.55-6.2h40.96a9 9 0 0 1 8.55 6.2l13.1 40A9 9 0 0 1 83.58 79H16.42a9 9 0 0 1-8.55-11.8Z",
                 "fill": {
                   "type": "color",
                   "name": "body"
