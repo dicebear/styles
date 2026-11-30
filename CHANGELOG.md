@@ -13,6 +13,8 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+## [11.1.0-rc.1] - 2026-11-30
+
 ### Added
 
 - **New style: Bears.** A bear from the shoulders up, in one of 32 outfits from
@@ -591,7 +593,8 @@ See the
   `*.min.json`) instead of TypeScript/JavaScript code, separating licensing and
   artwork concerns from implementation.
 
-[Unreleased]: https://github.com/dicebear/styles/compare/v11.0.0...HEAD
+[Unreleased]: https://github.com/dicebear/styles/compare/v11.1.0-rc.1...HEAD
+[11.1.0-rc.1]: https://github.com/dicebear/styles/compare/v11.0.0...v11.1.0-rc.1
 [11.0.0]: https://github.com/dicebear/styles/compare/v11.0.0-rc.5...v11.0.0
 [11.0.0-rc.5]: https://github.com/dicebear/styles/compare/v11.0.0-rc.4...v11.0.0-rc.5
 [11.0.0-rc.4]: https://github.com/dicebear/styles/compare/v11.0.0-rc.3...v11.0.0-rc.4
