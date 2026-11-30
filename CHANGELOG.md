@@ -15,6 +15,10 @@ Versions track the DiceBear release line.
 
 ### Added
 
+- **New style: Bears.** A bear from the shoulders up, in one of 32 outfits from
+  hoodie to raincoat. Shading is flat, without gradients. Most faces are
+  friendly. About 6 % of the bears blow a party horn in a cloud of confetti,
+  and the sleeve of the raised arm follows the outfit. CC0 1.0.
 - **New style: Gaze 3D.** A flat 3D variant of Gaze. The eleven shapes are slabs
   with a visible side, and the two eyes hover in front of them and cast a
   shadow. There are eleven pairs of eyes and four poses, each facing left or
