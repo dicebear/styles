@@ -30,6 +30,11 @@ Versions track the DiceBear release line.
   the edge of the picture. It comes in from one of eight directions. How far it
   is shifted and turned and how large it is varies from seed to seed, without
   fixed steps. There are 15 shapes, 13 pairs of eyes and 12 mouths. CC0 1.0.
+- **New style: Skyline.** A tower with one or two lower buildings, as an avatar
+  for a team, a workspace or a company. The fronts are white, and the side walls
+  and lines share one color. There are 16 towers, 10 lower buildings and five
+  ways to arrange them. Windows are off by default, `facadeProbability` gives
+  them to the towers. CC0 1.0.
 
 ## [11.0.0] - 2026-11-25
 

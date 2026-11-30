@@ -1,0 +1,1223 @@
+{
+  "$schema": "https://cdn.hopjs.net/npm/@dicebear/schema@3.0.0/dist/definition.min.json",
+  "$comment": "Exported by DiceBear Studio for Figma. https://www.figma.com/community/plugin/1005765655729342787",
+  "meta": {
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "text": "„Skyline” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+    },
+    "creator": {
+      "name": "DiceBear",
+      "url": "https://www.dicebear.com"
+    },
+    "source": {
+      "name": "Skyline",
+      "url": "https://www.dicebear.com"
+    }
+  },
+  "canvas": {
+    "elements": [
+      {
+        "name": "layout",
+        "type": "component"
+      }
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "attributes": {
+    "fill": "none",
+    "shape-rendering": "auto"
+  },
+  "components": {
+    "blockLeft": {
+      "width": 44,
+      "height": 74,
+      "variants": {
+        "chamfer": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 25.2 12 18h14l10 13v41H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 20h11.02L34 31.68V70H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "curve": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 72V25.2L12 18a24 24 0 0 1 24 24v30z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 72V20.09A22 22 0 0 1 34 42v30z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "flat": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 29.2 12 22h24v50H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 24h20v46H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "gable": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m2.4 37.2 12-17L24 13l12 17v42H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m14 30.63 10-14.16 10 14.16V70H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "lean": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 21.2 12 14l24 14v44H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m14 17.48 20 11.67V70H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "low": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 41.2 12 34h24v38H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 36h20v34H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "shed": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 37.2 12 30l24-16v58H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m14 31.07 20-13.33V70H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "silo": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M8 72V28a14 14 0 0 1 28 0v44z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 72V19.06A12 12 0 0 1 34 28v44z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "tall": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 17.2 12 10h24v62H2.4z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 12h20v58H14z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "vault": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.4 72V37.2a12 12 0 0 1 4.8-9.6l9.6-7.2A12 12 0 0 1 36 30v42z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M14 72V30a10 10 0 0 1 20 0v42z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "blockRight": {
+      "extends": "blockLeft"
+    },
+    "facade": {
+      "width": 22,
+      "height": 26,
+      "probability": 0,
+      "variants": {
+        "column": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7.8 3h6.4a.8.8 0 0 1 .8.8v4.4a.8.8 0 0 1-.8.8H7.8a.8.8 0 0 1-.8-.8V3.8a.8.8 0 0 1 .8-.8m0 11h6.4a.8.8 0 0 1 .8.8v4.4a.8.8 0 0 1-.8.8H7.8a.8.8 0 0 1-.8-.8v-4.4a.8.8 0 0 1 .8-.8",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        },
+        "dots": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M3.5 5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1-5 0m10 0a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1-5 0m-10 9a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1-5 0m10 0a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1-5 0",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        },
+        "floors": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M5 3h12a2 2 0 0 1 0 4H5a2 2 0 0 1 0-4m0 8h12a2 2 0 0 1 0 4H5a2 2 0 0 1 0-4m0 8h12a2 2 0 0 1 0 4H5a2 2 0 0 1 0-4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        },
+        "pairs": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M4.3 3h3.4a.8.8 0 0 1 .8.8v4.4a.8.8 0 0 1-.8.8H4.3a.8.8 0 0 1-.8-.8V3.8a.8.8 0 0 1 .8-.8m10 0h3.4a.8.8 0 0 1 .8.8v4.4a.8.8 0 0 1-.8.8h-3.4a.8.8 0 0 1-.8-.8V3.8a.8.8 0 0 1 .8-.8m-10 11h3.4a.8.8 0 0 1 .8.8v4.4a.8.8 0 0 1-.8.8H4.3a.8.8 0 0 1-.8-.8v-4.4a.8.8 0 0 1 .8-.8m10 0h3.4a.8.8 0 0 1 .8.8v4.4a.8.8 0 0 1-.8.8h-3.4a.8.8 0 0 1-.8-.8v-4.4a.8.8 0 0 1 .8-.8",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        },
+        "pier": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M9 4a2 2 0 0 1 4 0v16a2 2 0 0 1-4 0z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        },
+        "piers": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M4 4a2 2 0 0 1 4 0v14a2 2 0 0 1-4 0zm10 0a2 2 0 0 1 4 0v14a2 2 0 0 1-4 0z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        },
+        "slits": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M2.5 4a2 2 0 0 1 4 0v10a2 2 0 0 1-4 0zM9 4a2 2 0 0 1 4 0v10a2 2 0 0 1-4 0zm6.5 0a2 2 0 0 1 4 0v10a2 2 0 0 1-4 0z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "layout": {
+      "width": 100,
+      "height": 100,
+      "variants": {
+        "center": {
+          "elements": [
+            {
+              "name": "tower",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(14 2)"
+              }
+            },
+            {
+              "name": "blockLeft",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(7 44)"
+              }
+            },
+            {
+              "name": "blockRight",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(56 50)"
+              }
+            }
+          ]
+        },
+        "left": {
+          "elements": [
+            {
+              "name": "tower",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(3 2)"
+              }
+            },
+            {
+              "name": "blockRight",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(56 36)"
+              }
+            },
+            {
+              "name": "blockLeft",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(32 56)"
+              }
+            }
+          ]
+        },
+        "pairLeft": {
+          "elements": [
+            {
+              "name": "tower",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(10 2)"
+              }
+            },
+            {
+              "name": "blockRight",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(50 44)"
+              }
+            }
+          ]
+        },
+        "pairRight": {
+          "elements": [
+            {
+              "name": "tower",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(30 2)"
+              }
+            },
+            {
+              "name": "blockLeft",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(16 40)"
+              }
+            }
+          ]
+        },
+        "right": {
+          "elements": [
+            {
+              "name": "blockLeft",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(5 36)"
+              }
+            },
+            {
+              "name": "tower",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(31 2)"
+              }
+            },
+            {
+              "name": "blockRight",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(24 56)"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "tower": {
+      "width": 60,
+      "height": 108,
+      "variants": {
+        "antenna": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M33 8a2 2 0 0 0-4 0v18a2 2 0 0 0 4 0z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 35 12-9h30v80H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 28h26v76H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 35)"
+              }
+            }
+          ]
+        },
+        "blade": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 21 12-9 30 44v50H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m24 18.48 26 38.14V104H24z",
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        "butterfly": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 31 12-9 8 6 22-16v94H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m24 26 4.8 3.6a2 2 0 0 0 2.38.02L50 15.93V104H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 38)"
+              }
+            }
+          ]
+        },
+        "chamfer": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 21 12-9h17l13 16v78H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 14h14.05L50 28.71V104H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 34)"
+              }
+            }
+          ]
+        },
+        "curve": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 106V21l12-9a30 30 0 0 1 30 30v64z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 106V14.07A28 28 0 0 1 50 42v64z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 38)"
+              }
+            }
+          ]
+        },
+        "dome": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M17 44V34a14 14 0 0 1 28 0v10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M26 44V23.09A12 12 0 0 1 43 34v10z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 45 12-9h30v70H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 38h26v66H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 45)"
+              }
+            }
+          ]
+        },
+        "drum": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 106V22q21-12 42 0v84z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 106V18.7q12.95-2.6 26 4.47V106z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 30)"
+              }
+            }
+          ]
+        },
+        "gable": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 42 15-22 12-9 15 22v73H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m24 33.62 13-19.07 13 19.07V104H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 40)"
+              }
+            }
+          ]
+        },
+        "notch": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 21 12-9h15v18h15v76H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 14h11v16a2 2 0 0 0 2 2h13v72H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 40)"
+              }
+            }
+          ]
+        },
+        "pitch": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 41 12-9 30-20v94H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m24 33.07 26-17.33V104H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 40)"
+              }
+            }
+          ]
+        },
+        "scoop": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 106V21l12-9q3 21 30 24v70z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 106V23.63q7.22 11.57 26 14.14V106z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 42)"
+              }
+            }
+          ]
+        },
+        "setback": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M19 18.75 28 12h16v94H19z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M30 14h12v90H30z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 43 12-9h30v72H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 36h26v68H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 43)"
+              }
+            }
+          ]
+        },
+        "slab": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 27 12-9h30v88H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 20h26v84H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 28)"
+              }
+            }
+          ]
+        },
+        "slant": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 21 12-9 30 18v76H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m24 15.53 26 15.6V104H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 38)"
+              }
+            }
+          ]
+        },
+        "step": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m10 41 12-9v-9l12-9h18v92H10z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 34h10a2 2 0 0 0 2-2V16h14v88H24z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 42)"
+              }
+            }
+          ]
+        },
+        "vault": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 106V39a15 15 0 0 1 6-12l12-9a15 15 0 0 1 24 12v76z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M24 106V30a13 13 0 0 1 26 0v76z",
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "name": "facade",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(26 34)"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "colors": {
+    "background": {
+      "values": [
+        "#bde9f1",
+        "#c4ead6",
+        "#c9dffb",
+        "#d8e8c6",
+        "#e1d6f8",
+        "#f6e5bb",
+        "#f9d2df",
+        "#fdd7c4"
+      ]
+    },
+    "ink": {
+      "values": [
+        "#0e6f81",
+        "#1c6f4e",
+        "#3662a7",
+        "#6b56a3",
+        "#9e466d",
+        "#b14b43"
+      ]
+    }
+  }
+}

@@ -205,6 +205,9 @@ var ShapeGrid string
 //go:embed src/shapes.json
 var Shapes string
 
+//go:embed src/skyline.json
+var Skyline string
+
 //go:embed src/slice.json
 var Slice string
 
@@ -353,6 +356,8 @@ func Get(name string) (string, bool) {
 		return ShapeGrid, true
 	case "shapes":
 		return Shapes, true
+	case "skyline":
+		return Skyline, true
 	case "slice":
 		return Slice, true
 	case "sprouts":
@@ -440,6 +445,7 @@ func All() []string {
 		"shape-face",
 		"shape-grid",
 		"shapes",
+		"skyline",
 		"slice",
 		"sprouts",
 		"squircles",
