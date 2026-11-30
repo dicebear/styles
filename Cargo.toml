@@ -59,6 +59,8 @@ all = [
   "identicon",
   "initial-face",
   "initials",
+  "jonna",
+  "jonna-kids",
   "landscape",
   "line-face",
   "loops",
@@ -129,6 +131,8 @@ icons = []
 identicon = []
 initial-face = []
 initials = []
+jonna = []
+jonna-kids = []
 landscape = []
 line-face = []
 loops = []

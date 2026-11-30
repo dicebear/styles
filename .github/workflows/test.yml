@@ -54,9 +54,9 @@ jobs:
           node-version: 24
 
       - name: Install the DiceBear CLI
-        # The 11.x CLI, release candidates included until 11.0.0 is out. The
-        # 10.x CLI rejects the 11.x definitions (extends, animations).
-        run: npm install --global "dicebear@^11.0.0-rc.4"
+        # 11.1, release candidates included until 11.1.0 is out. Older CLIs
+        # reject the definitions that use minContrast.
+        run: npm install --global "dicebear@^11.1.0-rc.1"
 
       - name: Report definitions the svgo pass would still shrink
         continue-on-error: true

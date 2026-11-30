@@ -257,6 +257,22 @@ came from.
 | License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                       |
 |  Source | [Initials](https://www.dicebear.com)                                                |
 
+### Jonna Kids
+
+|    File | [src/jonna-kids.json](https://github.com/dicebear/styles/blob/main/src/jonna-kids.json) |
+| ------: | :-------------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                                    |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                           |
+|  Source | [Jonna Kids](https://www.dicebear.com)                                                  |
+
+### Jonna
+
+|    File | [src/jonna.json](https://github.com/dicebear/styles/blob/main/src/jonna.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Jonna](https://www.dicebear.com)                                             |
+
 ### Landscape
 
 |    File | [src/landscape.json](https://github.com/dicebear/styles/blob/main/src/landscape.json) |

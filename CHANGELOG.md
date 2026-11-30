@@ -26,6 +26,14 @@ Versions track the DiceBear release line.
   around, while the eyes float and blink. `turnAnimation`, `hopAnimation`,
   `lookAnimation`, `hoverAnimation` and `blinkAnimation` switch the parts
   separately. Hand-authored, CC0 1.0.
+- **New style: Jonna.** A person from the shoulders up, in three-quarter view.
+  Flat colors make the shapes, and a dark line follows only part of their edges.
+  There are 47 hairstyles and head coverings, 29 outfits, eight beards, hearing
+  aids and eight skin tones. `minContrast` keeps neighboring colors apart, so
+  the style needs DiceBear 11.1. Hand-authored, CC0 1.0.
+- **New style: Jonna Kids.** Children in the look of Jonna, with their own
+  proportions, faces and clothes. There are 48 hairstyles and head coverings and
+  27 outfits. Like Jonna, it needs DiceBear 11.1. Hand-authored, CC0 1.0.
 - **New style: Shape Face.** A flat, rounded shape with a small face, cut off by
   the edge of the picture. It comes in from one of eight directions. How far it
   is shifted and turned and how large it is varies from seed to seed, without
