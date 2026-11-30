@@ -57,6 +57,9 @@ pub const AVATAAARS: &str = include_str!("src/avataaars.json");
 #[cfg(feature = "avataaars-neutral")]
 pub const AVATAAARS_NEUTRAL: &str = include_str!("src/avataaars-neutral.json");
 
+#[cfg(feature = "bears")]
+pub const BEARS: &str = include_str!("src/bears.json");
+
 #[cfg(feature = "big-ears")]
 pub const BIG_EARS: &str = include_str!("src/big-ears.json");
 
@@ -246,6 +249,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "avataaars" => Some(AVATAAARS),
         #[cfg(feature = "avataaars-neutral")]
         "avataaars-neutral" => Some(AVATAAARS_NEUTRAL),
+        #[cfg(feature = "bears")]
+        "bears" => Some(BEARS),
         #[cfg(feature = "big-ears")]
         "big-ears" => Some(BIG_EARS),
         #[cfg(feature = "big-ears-neutral")]
@@ -382,6 +387,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("avataaars");
     #[cfg(feature = "avataaars-neutral")]
     v.push("avataaars-neutral");
+    #[cfg(feature = "bears")]
+    v.push("bears");
     #[cfg(feature = "big-ears")]
     v.push("big-ears");
     #[cfg(feature = "big-ears-neutral")]

@@ -55,6 +55,9 @@ var Avataaars string
 //go:embed src/avataaars-neutral.json
 var AvataaarsNeutral string
 
+//go:embed src/bears.json
+var Bears string
+
 //go:embed src/big-ears.json
 var BigEars string
 
@@ -244,6 +247,8 @@ func Get(name string) (string, bool) {
 		return Avataaars, true
 	case "avataaars-neutral":
 		return AvataaarsNeutral, true
+	case "bears":
+		return Bears, true
 	case "big-ears":
 		return BigEars, true
 	case "big-ears-neutral":
@@ -375,6 +380,7 @@ func All() []string {
 		"adventurer-neutral",
 		"avataaars",
 		"avataaars-neutral",
+		"bears",
 		"big-ears",
 		"big-ears-neutral",
 		"big-smile",
