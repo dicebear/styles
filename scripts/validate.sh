@@ -52,11 +52,13 @@ IMPLEMENTATIONS=(
   -i image:dotnet-jsonschema-net:read_timeout_sec=20 # C#
 )
 
+# Without --expect valid, Bowtie accepts either result and the script passes
+# whatever the definitions contain.
 if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
-  bowtie validate "${IMPLEMENTATIONS[@]}" "$SCHEMA_FILE" "$SRC_DIR"/*.json \
+  bowtie validate --expect valid "${IMPLEMENTATIONS[@]}" "$SCHEMA_FILE" "$SRC_DIR"/*.json \
     | bowtie summary --show failures --format markdown \
     | tee "$GITHUB_STEP_SUMMARY"
 else
-  bowtie validate "${IMPLEMENTATIONS[@]}" "$SCHEMA_FILE" "$SRC_DIR"/*.json \
+  bowtie validate --expect valid "${IMPLEMENTATIONS[@]}" "$SCHEMA_FILE" "$SRC_DIR"/*.json \
     | bowtie summary --show failures
 fi
