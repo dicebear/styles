@@ -13,6 +13,22 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Changed
+
+- **Jonna and Jonna Kids:** Vitiligo and birthmarks are rarer and closer to how
+  often they occur in life. Vitiligo is down from 2.7 % to 0.7 % of the avatars
+  in Jonna and from 4.2 % to 0.2 % in Jonna Kids. Other seeds pick different
+  skin details because of it.
+
+### Fixed
+
+- **Jonna and Jonna Kids:** The coil of the cochlear implant was drawn on top of
+  hats, headbands and turbans. It now lies below them and sits a little higher
+  on the head.
+- **Jonna Kids:** The straps of the bike helmet run in front of and behind the
+  ear and meet in a buckle. The headscarf covers the hearing aid, which stuck
+  out at its edge.
+
 ## [11.1.0-rc.1] - 2026-11-30
 
 ### Added
