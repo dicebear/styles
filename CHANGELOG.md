@@ -13,6 +13,8 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+## [11.1.0] - 2026-12-01
+
 The first stable release of 11.1. Six styles are new: Bears, Gaze 3D, Jonna,
 Jonna Kids, Shape Face and Skyline. Jonna and Jonna Kids need DiceBear 11.1, all
 other styles also work with 11.0. The definitions are the same as in
@@ -616,7 +618,8 @@ See the
   `*.min.json`) instead of TypeScript/JavaScript code, separating licensing and
   artwork concerns from implementation.
 
-[Unreleased]: https://github.com/dicebear/styles/compare/v11.1.0-rc.2...HEAD
+[Unreleased]: https://github.com/dicebear/styles/compare/v11.1.0...HEAD
+[11.1.0]: https://github.com/dicebear/styles/compare/v11.1.0-rc.2...v11.1.0
 [11.1.0-rc.2]: https://github.com/dicebear/styles/compare/v11.1.0-rc.1...v11.1.0-rc.2
 [11.1.0-rc.1]: https://github.com/dicebear/styles/compare/v11.0.0...v11.1.0-rc.1
 [11.0.0]: https://github.com/dicebear/styles/compare/v11.0.0-rc.5...v11.0.0
