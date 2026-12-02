@@ -13,6 +13,32 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Changed
+
+- **All styles:** The definitions reference schema 3.2.0. Jonna needs DiceBear
+  11.2, because its headscarf hides the beard with `hides`, and core 11.1
+  rejects the definition. Every other style works with 11.1 as before.
+
+### Fixed
+
+These fixes change about 39 % of the Jonna avatars and 28 % of the Jonna Kids
+avatars. Every seed still picks the same variants.
+
+- **Jonna and Jonna Kids:** The case of a hearing aid lay on top of the ear. It
+  now sits behind it, and the coil of the cochlear implant lies on the head
+  instead of half beside it.
+- **Jonna and Jonna Kids:** Earrings hung from the edge below the earlobe. They
+  now hang from the lobe itself.
+- **Jonna:** The beret left a gap at the right temple where the coil of an
+  implant showed. A lock of hair fills it now.
+- **Jonna and Jonna Kids:** The headscarf covered the neck and shoulders like a
+  cape. It is now a loose cloth over shoulder-length hair with a fringe, wound
+  once round the neck with one end over the shoulder, and it carries the tag
+  `hairLength:medium`. In Jonna it hides the beard.
+- **Jonna and Jonna Kids:** The cap, the bucket hat and the sun hat threw no
+  shade, while the headscarf does. Their brims, and the rim of the helmet in
+  Jonna Kids, now throw a light shade on the forehead.
+
 ## [11.1.0] - 2026-12-01
 
 The first stable release of 11.1. Six styles are new: Bears, Gaze 3D, Jonna,

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://cdn.hopjs.net/npm/@dicebear/schema@3.1.0/dist/definition.min.json",
+  "$schema": "https://cdn.hopjs.net/npm/@dicebear/schema@3.2.0/dist/definition.min.json",
   "$comment": "Hand-authored definition (no Figma source).",
   "meta": {
     "license": {
@@ -180,17 +180,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -328,17 +328,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -476,17 +476,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -4617,8 +4617,8 @@
               "name": "circle",
               "type": "element",
               "attributes": {
-                "cx": "8.5",
-                "cy": "22.6",
+                "cx": "8",
+                "cy": "19.6",
                 "r": "4.2",
                 "stroke": {
                   "type": "color",
@@ -4638,9 +4638,9 @@
               "name": "circle",
               "type": "element",
               "attributes": {
-                "cx": "8.5",
-                "cy": "19",
-                "r": "2.8",
+                "cx": "8",
+                "cy": "15.6",
+                "r": "2.6",
                 "fill": {
                   "type": "color",
                   "name": "earrings"
@@ -6425,17 +6425,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -6491,17 +6491,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -6580,17 +6580,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -7248,17 +7248,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -7336,6 +7336,13 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
@@ -7343,10 +7350,15 @@
               }
             },
             {
-              "name": "hearingAid",
-              "type": "component",
+              "name": "path",
+              "type": "element",
               "attributes": {
-                "transform": "translate(120 56)"
+                "d": "M66 80c14 2.25 26 2.75 36 2.75 12 0 24-.87 35-3.35C126 66 80 66 66 80",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
               }
             },
             {
@@ -7445,6 +7457,18 @@
                   "type": "color",
                   "name": "hair"
                 }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M66 80c14 2.25 26 2.75 36 2.75 12 0 24-.87 35-3.35C126 66 80 66 66 80",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
               }
             },
             {
@@ -7554,17 +7578,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -7642,6 +7666,13 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
@@ -7649,10 +7680,15 @@
               }
             },
             {
-              "name": "hearingAid",
-              "type": "component",
+              "name": "path",
+              "type": "element",
               "attributes": {
-                "transform": "translate(120 56)"
+                "d": "M62 74c14 4.6 26 6.38 38 6.38 14 0 28-2.78 38.4-6.98C126 66 80 66 62 74",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
               }
             },
             {
@@ -7796,17 +7832,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -7932,6 +7968,18 @@
                   "type": "color",
                   "name": "hair"
                 }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M62 74c14 4.6 26 6.38 38 6.38 14 0 28-2.78 38.4-6.98C126 66 80 66 62 74",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
               }
             },
             {
@@ -8075,17 +8123,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -8461,17 +8509,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ]
@@ -8550,17 +8598,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -8642,17 +8690,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -8719,17 +8767,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -8807,17 +8855,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -8987,17 +9035,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -9076,17 +9124,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -9208,17 +9256,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -9241,6 +9289,40 @@
         "headscarf": {
           "elements": [
             {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M100 32c-30 0-44 24-44 55.5-.59 22.49 2.06 39.36 7.17 51.2 4.13 10.72 9.63 26.9 11.29 54.1h78.39c-.99-14.4-1.99-28.8-1.2-40.53-.05-16.84-.35-36.45-2.89-56.27-.36-40-15.96-64-48.76-64",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M100 32c-30 0-44 24-44 55.5-.59 22.49 2.06 39.36 7.17 51.2 4.13 10.72 9.63 26.9 11.29 54.1h78.39c-.99-14.4-1.99-28.8-1.2-40.53-.05-16.84-.35-36.45-2.89-56.27-.36-40-15.96-64-48.76-64",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M100 34c-30-1-40.8 20-43.2 51-1.12 19 1.62 38.27 6.92 52.07 3.95 9.4 10.83 15.2 19.69 16.6h45.18l6.81-8.71 1-88.96Z",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
               "name": "bust",
               "type": "component"
             },
@@ -9248,67 +9330,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M101 32c-29 0-45 22-44 51.75C57.4 100 59 112 57 123c-4 11-14 19-15 35s2 32 4 52h114c3-18 5-36 4-50s-11.4-21-13-32c-1.4-12 .4-28-.4-43-1-31-21.6-53-49.6-53",
-                "fill": {
-                  "type": "color",
-                  "name": "headwear"
-                }
-              }
-            },
-            {
-              "name": "head",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(50 30)"
-              }
-            },
-            {
-              "name": "details",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(62 80)"
-              }
-            },
-            {
-              "name": "mouth",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(74 104)"
-              }
-            },
-            {
-              "name": "nose",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(78 82)"
-              }
-            },
-            {
-              "name": "eyes",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(68 76)"
-              }
-            },
-            {
-              "name": "eyebrows",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(68 66)"
-              }
-            },
-            {
-              "name": "glasses",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(60 70)"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M66.2 85.63H63C59 52 77 36 101 36c28 0 43 20 42 50.25V136h-26c5.6-16 9.4-32 9.4-47.25C126.4 78 114 69.6 97.6 69.6 82 69.6 70.4 74 66.2 85.63",
+                "d": "M55.68 88.75c-.8 19.25 1.86 36.32 6.57 48.32 3.53 7.89 9.04 13.07 15.87 15.9l4.91-3.55C73.32 141.87 63.8 123.27 60.48 90Z",
                 "fill": {
                   "type": "color",
                   "name": "headwear"
@@ -9319,13 +9341,47 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M56 138c16 12 54 16 82 6",
+                "d": "M70.8 81.88c-.8 5-6.8 5.37-7.6 1.25C58.4 52 76 34 100 34c32.8 0 41.2 26 42.7 53.5 2.7 18.5 1.99 37.57-.01 54.37-1.25 7.55-5.72 10.4-9.91 10.4-4.94 0-8.13-4.32-8.08-10.4.72-22.28 2.7-53.12-2.1-66.27C108 74.6 96 74 88 74.4c-10 .2-16 1.6-17.2 7.48",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M143.36 96c-3 15.95-6.89 37.76-8.7 56.27-1.23 11.73-1.93 26.13-2.72 40.53h-5.19c1.66-14.4 3.32-28.8 4.98-40.53 1.94-18.51 5.66-40.32 11.63-56.27",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M148.76 92c.71 21.9.06 43.43-.47 60.27-.42 13.33.58 27.73 1.57 40.53h-17.92c.79-14.4 1.49-28.8 2.72-40.53 1.81-18.51 5.7-40.32 8.7-56.27Z",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M145.18 115.82c-.93 24.48-1.81 44.48-1.49 65.78",
                 "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
                 },
-                "stroke-width": "2.6",
+                "stroke-width": "2.2",
                 "stroke-linecap": "round",
                 "stroke-linejoin": "round"
               }
@@ -9334,13 +9390,119 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M138 144c-20 14-52 22-84 22m92-30c0 16-12 32-28 42",
+                "d": "M60.48 87.5C60.8 70 64.8 66 76 58c9-6 20-8 32-6 23.6 4 32.6 14 33.8 38-3-14-11.8-27-33.8-31-11-2-21 0-28 5-10 7-16 16-19.52 23.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M55.68 92C53.6 58 70 29.4 100 28.6c32.8-.9 48.16 27.4 48.76 67.4h-5.4C142.04 66 131.6 56 108 52c-12-2-23 0-32 6-11.2 8-15.2 12-15.52 29.5V96h-4.8Z",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M114 37c9 3.6 17 9.6 20 17",
                 "fill": "none",
                 "stroke": {
                   "type": "color",
                   "name": "ink"
                 },
-                "stroke-width": "2.6",
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M89 38c-7 3.4-12.4 8.6-15.6 15",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M61.76 126.43c8.42 10.29 24.86 14.71 42.47 13.99 17.72-.73 31.22-5.22 39.84-10.72 5.9-3.6 10.77-2.45 12.78 3.17.95 4.6-1.01 10.4-4.56 13.17-6.73 3.98-14.12 6.51-23.05 8.96-16.6 4-36.52 5.6-51.46 2.4-7.47-1.92-11.81-6.1-13.86-12.73-1.48-5.72-2.36-12.58-2.16-18.24",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M63.92 144.67c5.55 5.35 16.96 8.5 30.41 9.36 16.65.97 33.5-1.48 44.22-5.32 6.48-2.67 10.82-4.04 13.74-2.67-6.73 3.98-14.12 6.51-23.05 8.96-16.6 4-36.52 5.6-51.46 2.4-7.47-1.92-11.81-6.1-13.86-12.73",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M64.91 138.21c9.81 6.46 23.96 9.84 39.38 9.84 17.13 0 31.58-4.08 41.72-10.58",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M70.53 151.3c12.23 3.7 27.17 5.3 43.77 3.7",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M149.77 132.87c2.08.78 3.41 3.09 4.07 6.08",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.2",
                 "stroke-linecap": "round",
                 "stroke-linejoin": "round"
               }
@@ -9348,6 +9510,7 @@
           ],
           "weight": 0.7,
           "tags": [
+            "hairLength:medium",
             "headwear:headscarf"
           ]
         },
@@ -9399,17 +9562,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -9554,17 +9717,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -9612,6 +9775,18 @@
                 },
                 "stroke-width": "2.4",
                 "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M64 75c14 3.6 26 4.4 37 4.4 12 0 25-.8 37-3.8C124 62 76 62 64 75",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
               }
             },
             {
@@ -9718,17 +9893,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -9954,17 +10129,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -10032,17 +10207,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -10124,17 +10299,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -10268,17 +10443,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -10372,17 +10547,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -10486,17 +10661,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ]
@@ -10660,17 +10835,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ]
@@ -10734,6 +10909,18 @@
                   "type": "color",
                   "name": "hair"
                 }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M60 74.6c14 3.8 28 5 43 5s29-1.6 42-5.6c-15-12-69-12-85 .6",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
               }
             },
             {
@@ -10882,17 +11069,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ]
@@ -10945,17 +11132,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             },
             {
@@ -11192,17 +11379,17 @@
               }
             },
             {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
               "name": "earrings",
               "type": "component",
               "attributes": {
                 "transform": "translate(126 84)"
-              }
-            },
-            {
-              "name": "hearingAid",
-              "type": "component",
-              "attributes": {
-                "transform": "translate(120 56)"
               }
             }
           ],
@@ -11357,8 +11544,8 @@
       }
     },
     "hearingAid": {
-      "width": 34,
-      "height": 50,
+      "width": 40,
+      "height": 56,
       "probability": 5,
       "variants": {
         "behindEar": {
@@ -11367,7 +11554,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M16 24c4-1.4 12 1.6 12.6 10 .2 5-1.2 9.6-3.6 11-1.6.8-2.6-1-1.8-3.4 2.4-7 .4-13.2-6.2-14.4-2.4-.6-3-2.4-1-3.2",
+                "d": "M22 28c4-1.4 12 1.6 12.6 10 .2 5-1.2 9.6-3.6 11-1.6.8-2.6-1-1.8-3.4 2.4-7 .4-13.2-6.2-14.4-2.4-.6-3-2.4-1-3.2",
                 "fill": {
                   "type": "color",
                   "name": "hearingAid"
@@ -11378,7 +11565,48 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M16 25.8c-3.4 1.2-5 4.8-3.4 9.8",
+                "d": "M15.4 34C17 27.6 29 28 29 39s-9 15.4-14 12.4Z",
+                "fill": {
+                  "type": "color",
+                  "name": "skin"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M17 32.5C22 29 29 31 29 39c0 9-7 13.5-13 12.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.5 37.5C19 37 17.5 40 19 44",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22 29.8c-3.4 1.2-5 4.8-3.4 9.8",
                 "fill": "none",
                 "stroke": {
                   "type": "color",
@@ -11393,8 +11621,8 @@
               "name": "circle",
               "type": "element",
               "attributes": {
-                "cx": "13.2",
-                "cy": "38",
+                "cx": "19.2",
+                "cy": "42",
                 "r": "2.6",
                 "fill": {
                   "type": "color",
@@ -11410,18 +11638,7 @@
               "name": "path",
               "type": "element",
               "attributes": {
-                "d": "M16 24c4-1.4 12 1.6 12.6 10 .2 5-1.2 9.6-3.6 11-1.6.8-2.6-1-1.8-3.4 2.4-7 .4-13.2-6.2-14.4-2.4-.6-3-2.4-1-3.2",
-                "fill": {
-                  "type": "color",
-                  "name": "hearingAid"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M27.6 29C27 18 21 8.4 12 6.4",
+                "d": "M30.6 29.4C28 19 18 7.5 7.5 7.5",
                 "fill": "none",
                 "stroke": {
                   "type": "color",
@@ -11436,13 +11653,65 @@
               "name": "circle",
               "type": "element",
               "attributes": {
-                "cx": "8.6",
-                "cy": "5.8",
-                "r": "5.6",
+                "cx": "7.5",
+                "cy": "7.5",
+                "r": "5",
                 "fill": {
                   "type": "color",
                   "name": "hearingAid"
                 }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22 28c4-1.4 12 1.6 12.6 10 .2 5-1.2 9.6-3.6 11-1.6.8-2.6-1-1.8-3.4 2.4-7 .4-13.2-6.2-14.4-2.4-.6-3-2.4-1-3.2",
+                "fill": {
+                  "type": "color",
+                  "name": "hearingAid"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M15.4 34C17 27.6 29 28 29 39s-9 15.4-14 12.4Z",
+                "fill": {
+                  "type": "color",
+                  "name": "skin"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M17 32.5C22 29 29 31 29 39c0 9-7 13.5-13 12.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.5 37.5C19 37 17.5 40 19 44",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
               }
             }
           ],
