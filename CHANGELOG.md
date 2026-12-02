@@ -13,6 +13,9 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+A minor release with fixes for Jonna and Jonna Kids. Jonna now needs DiceBear
+11.2, Jonna Kids still needs 11.1, and every other style also works with 11.0.
+
 ### Changed
 
 - **All styles:** The definitions reference schema 3.2.0. Jonna needs DiceBear
