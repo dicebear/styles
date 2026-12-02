@@ -22,7 +22,7 @@
 
   <PropertyGroup>
     <PackageId>DiceBear.Styles</PackageId>
-    <Version>11.1.0</Version>
+    <Version>11.2.0</Version>
     <Authors>Florian Körner</Authors>
     <Description>Definition files of the DiceBear avatar styles.</Description>
     <PackageTags>dicebear;avatar</PackageTags>

@@ -13,6 +13,8 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+## [11.2.0] - 2026-12-02
+
 A minor release with fixes for Jonna and Jonna Kids. Jonna now needs DiceBear
 11.2, Jonna Kids still needs 11.1, and every other style also works with 11.0.
 
@@ -647,7 +649,8 @@ See the
   `*.min.json`) instead of TypeScript/JavaScript code, separating licensing and
   artwork concerns from implementation.
 
-[Unreleased]: https://github.com/dicebear/styles/compare/v11.1.0...HEAD
+[Unreleased]: https://github.com/dicebear/styles/compare/v11.2.0...HEAD
+[11.2.0]: https://github.com/dicebear/styles/compare/v11.1.0...v11.2.0
 [11.1.0]: https://github.com/dicebear/styles/compare/v11.1.0-rc.2...v11.1.0
 [11.1.0-rc.2]: https://github.com/dicebear/styles/compare/v11.1.0-rc.1...v11.1.0-rc.2
 [11.1.0-rc.1]: https://github.com/dicebear/styles/compare/v11.0.0...v11.1.0-rc.1
