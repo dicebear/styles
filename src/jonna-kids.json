@@ -10720,6 +10720,126 @@
             "hairLength:medium"
           ]
         },
+        "skullcap": {
+          "elements": [
+            {
+              "name": "bust",
+              "type": "component"
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M70.5 81.56c-1.1 2.57-7.1 2.57-7.5-1.25C59 52 77 36 102 36c24 0 38 16 36 44-.4 3.13-3 5.63-5.5 6.25l-.5 1.5c-1 2.25-7.4 2.25-8-.25l-.2-11.5c-3.8 0-7.8-1.4-10.8-6-2 4-7 5.6-13 5.6-3-.6-5-2.6-6-6.6-3 5-8 6.6-13 6.6-3-.6-4-2-5-4.2-1.6 4.2-4 7.6-5.5 10.16",
+                "fill": {
+                  "type": "color",
+                  "name": "hair"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M129.4 86c1.6-6.4 13.6-6 13.6 5s-9 15.4-14 12.4Z",
+                "fill": {
+                  "type": "color",
+                  "name": "skin"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M131 84.5c5-3.5 12-1.5 12 6.5 0 9-7 13.5-13 12.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M136.5 89.5c-3.5-.5-5 2.5-3.5 6.5",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "hearingAid",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(114 52)"
+              }
+            },
+            {
+              "name": "earrings",
+              "type": "component",
+              "attributes": {
+                "transform": "translate(126 84)"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M85 39c6-7 17-9 28-6s19 11 21 21c-15 1-37-6-49-15",
+                "fill": {
+                  "type": "color",
+                  "name": "headwear"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M90 37.5c11 7 28 12 40 12",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "accent"
+                },
+                "stroke-width": "2.3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M85 39c12 9 34 16 49 15",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.8",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0,
+          "tags": [
+            "hairLength:short",
+            "headwear:skullcap"
+          ]
+        },
         "spaceBuns": {
           "elements": [
             {

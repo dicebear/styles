@@ -13,6 +13,12 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Added
+
+- **Jonna and Jonna Kids** now include an opt-in `skullcap` (kippah) over short
+  hair. Set `headwearColor` for the cap and `accentColor` for the stripe.
+  Its weight is zero, so default avatars keep their original hairstyles.
+
 ## [11.2.0] - 2026-12-02
 
 A minor release with fixes for Jonna and Jonna Kids. Jonna now needs DiceBear
