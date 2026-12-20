@@ -13,6 +13,14 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Added
+
+- **Jonna and Jonna Kids:** A skullcap, a brimless cap with a narrow band that
+  sits on the crown and leaves the hair at the temples visible. Caps of this
+  shape are worn across many cultures. `hairVariant: ['skullcap']` picks it.
+  It joins the hair pool with the usual weight, so about 37 % of the Jonna
+  avatars and 41 % of the Jonna Kids avatars pick different hair than before.
+
 ## [11.2.0] - 2026-12-02
 
 A minor release with fixes for Jonna and Jonna Kids. Jonna now needs DiceBear
