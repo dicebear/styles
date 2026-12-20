@@ -20,8 +20,9 @@ still need the same DiceBear versions as in 11.2.0.
 
 ### Fixed
 
-This fix changes about 2 % of the Jonna avatars and 2 % of the Jonna Kids
-avatars. Every seed still picks the same variants.
+Only the avatars that wear a turban look different, about 2.4 % in Jonna and
+1.5 % in Jonna Kids, and on those only the turban changes. Every seed still
+picks the same variants.
 
 - **Jonna and Jonna Kids:** The turban was drawn with pleats that met in a peak
   at the front, the shape of a dastar, and in Jonna Kids it had a knot on top
