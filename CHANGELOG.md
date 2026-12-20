@@ -13,6 +13,18 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Fixed
+
+This fix changes about 2 % of the Jonna avatars and 2 % of the Jonna Kids
+avatars. Every seed still picks the same variants.
+
+- **Jonna and Jonna Kids:** The turban was drawn with pleats that met in a peak
+  at the front, the shape of a dastar, and in Jonna Kids it had a knot on top
+  like a patka. Both belong to one faith, while the two styles stick to headwear
+  that is worn across many cultures. The turban is now a wrapped one: three
+  layers of cloth round the head, slightly tilted, with a tucked end at the
+  left temple. The variant name, weight and tags stay the same.
+
 ## [11.2.0] - 2026-12-02
 
 A minor release with fixes for Jonna and Jonna Kids. Jonna now needs DiceBear

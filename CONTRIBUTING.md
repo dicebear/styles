@@ -99,6 +99,17 @@ open an issue on
 the failing fixture here, and wait for the schema change to land before
 you update the definition.
 
+## Headwear in Jonna and Jonna Kids
+
+Jonna and Jonna Kids stick to headwear that is worn across many cultures and
+beliefs and leave out pieces that belong to one religion, whichever one it is.
+A wrapped turban or a headscarf is in, a dastar, a hijab or a kippah is not.
+The line isn't sharp, so the drawings stay general on purpose: nothing meets in
+a peak, covers the hair in one particular way or sits in one particular spot.
+Both styles are CC0. A version with a specific piece can be published as a
+style of its own, and it works with the DiceBear library as a custom
+definition.
+
 ## Licensing
 
 Every avatar style in this repository ships with its own license. The
