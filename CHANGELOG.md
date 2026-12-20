@@ -13,6 +13,11 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+## [11.2.1] - 2026-12-20
+
+A patch release that redraws the turban in Jonna and Jonna Kids. Both styles
+still need the same DiceBear versions as in 11.2.0.
+
 ### Fixed
 
 This fix changes about 2 % of the Jonna avatars and 2 % of the Jonna Kids
