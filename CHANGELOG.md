@@ -13,6 +13,17 @@ Versions track the DiceBear release line.
 
 ## [Unreleased]
 
+### Added
+
+- **New style: Jonna Bots.** A robot from the shoulders up, in the look of
+  Jonna. The head is a machine such as a radio, a toaster or an oven, turned
+  slightly to the left, and the face sits on a plate or screen in a second
+  color. There are 13 heads, 18 pairs of eyes, 14 mouths and 15 attachments for
+  the top of the head, from antennas to a propeller. Most faces are friendly.
+  About 9 % have sad, worried or cross features, and `mood:positive` leaves them
+  out. Some eyes hide the brows with `hides`, so the style needs DiceBear 11.2.
+  Hand-authored, CC0 1.0.
+
 ## [11.2.1] - 2026-12-20
 
 A patch release that redraws the turban in Jonna and Jonna Kids. Both styles

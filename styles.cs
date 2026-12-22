@@ -160,6 +160,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>jonna</c> avatar style.</summary>
         public static string Jonna => Read("jonna");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>jonna-bots</c> avatar style.</summary>
+        public static string JonnaBots => Read("jonna-bots");
+
         /// <summary>Raw JSON definition of the DiceBear <c>jonna-kids</c> avatar style.</summary>
         public static string JonnaKids => Read("jonna-kids");
 
@@ -348,6 +351,8 @@ namespace DiceBear
                     return Initials;
                 case "jonna":
                     return Jonna;
+                case "jonna-bots":
+                    return JonnaBots;
                 case "jonna-kids":
                     return JonnaKids;
                 case "landscape":
@@ -470,6 +475,7 @@ namespace DiceBear
                 "initial-face",
                 "initials",
                 "jonna",
+                "jonna-bots",
                 "jonna-kids",
                 "landscape",
                 "line-face",
