@@ -257,6 +257,14 @@ came from.
 | License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                       |
 |  Source | [Initials](https://www.dicebear.com)                                                |
 
+### Jonna Bots
+
+|    File | [src/jonna-bots.json](https://github.com/dicebear/styles/blob/main/src/jonna-bots.json) |
+| ------: | :-------------------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                                    |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                           |
+|  Source | [Jonna Bots](https://www.dicebear.com)                                                  |
+
 ### Jonna Kids
 
 |    File | [src/jonna-kids.json](https://github.com/dicebear/styles/blob/main/src/jonna-kids.json) |
