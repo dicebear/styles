@@ -23,11 +23,34 @@ Versions track the DiceBear release line.
   About 9 % have sad, worried or cross features, and `mood:positive` leaves them
   out. Some eyes hide the brows with `hides`, so the style needs DiceBear 11.2.
   Hand-authored, CC0 1.0.
-- **Jonna and Jonna Kids:** A skullcap, a brimless cap with a narrow band that
-  sits on the crown and leaves the hair at the temples visible. Caps of this
-  shape are worn across many cultures. `hairVariant: ['skullcap']` picks it.
-  It joins the hair pool with the usual weight, so about 37 % of the Jonna
-  avatars and 41 % of the Jonna Kids avatars pick different hair than before.
+- **Jonna and Jonna Kids:** More expressions, hair and clothes. Jonna grows from
+  154 to 189 variants, Jonna Kids from 126 to 151.
+  - Both styles get the eyes `downward`, `happyTears`, `sad`, `sideways`,
+    `stern` and `wide`, the brows `cross` and `skeptical`, and the mouths
+    `braces`, `gasp`, `sideGrin`, `uneasy` and `wail`. New for the hair are
+    `bubblePonytail`, `earmuffs`, `flapHat` and `skullcap`, and for the clothes
+    `neckerchief`. The skullcap is a brimless cap with a narrow band, a shape
+    that is worn across many cultures.
+  - Jonna also gets the brows `peaked`, the mouths `grimace` and `tongue`, the
+    hair `fedora`, `mullet` and `slickedBack`, the glasses `hexagon`, and the
+    clothes `denimJacket`, `diamonds`, `leafShirt`, `offShoulder` and `puffer`.
+  - Jonna Kids also gets the eyes `tearful`, the mouth `frown`, the hair
+    `bearBeanie` and `halfUp`, the glasses `shades`, and the clothes `daisies`
+    and `planet`.
+- **Jonna:** A new component `neckwear` with `beads`, `chain`, `choker`,
+  `headphones` and `pendant`. `neckwearProbability` is 18 % by default, and
+  `neckwearColor` sets the color. The headscarf and clothes that close the neck
+  hide it.
+
+### Changed
+
+- **Jonna and Jonna Kids:** The new variants join the existing ones, so about
+  97 % of the Jonna avatars and 82 % of the Jonna Kids avatars look different
+  than in 11.2.1. Sad, worried or cross features now show up on about 6 % of the
+  avatars in both styles, up from 4 % and 3 %. `mood:positive` still leaves them
+  out.
+- **Jonna Kids:** The style needs DiceBear 11.2, because eyes with tears hide
+  the glasses with `hides`.
 
 ## [11.2.1] - 2026-12-20
 
