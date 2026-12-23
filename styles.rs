@@ -129,6 +129,9 @@ pub const GLASS: &str = include_str!("src/glass.json");
 #[cfg(feature = "glyphs")]
 pub const GLYPHS: &str = include_str!("src/glyphs.json");
 
+#[cfg(feature = "group")]
+pub const GROUP: &str = include_str!("src/group.json");
+
 #[cfg(feature = "icons")]
 pub const ICONS: &str = include_str!("src/icons.json");
 
@@ -318,6 +321,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "glass" => Some(GLASS),
         #[cfg(feature = "glyphs")]
         "glyphs" => Some(GLYPHS),
+        #[cfg(feature = "group")]
+        "group" => Some(GROUP),
         #[cfg(feature = "icons")]
         "icons" => Some(ICONS),
         #[cfg(feature = "identicon")]
@@ -470,6 +475,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("glass");
     #[cfg(feature = "glyphs")]
     v.push("glyphs");
+    #[cfg(feature = "group")]
+    v.push("group");
     #[cfg(feature = "icons")]
     v.push("icons");
     #[cfg(feature = "identicon")]

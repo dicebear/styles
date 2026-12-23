@@ -127,6 +127,9 @@ var Glass string
 //go:embed src/glyphs.json
 var Glyphs string
 
+//go:embed src/group.json
+var Group string
+
 //go:embed src/icons.json
 var Icons string
 
@@ -316,6 +319,8 @@ func Get(name string) (string, bool) {
 		return Glass, true
 	case "glyphs":
 		return Glyphs, true
+	case "group":
+		return Group, true
 	case "icons":
 		return Icons, true
 	case "identicon":
@@ -439,6 +444,7 @@ func All() []string {
 		"gaze-3d",
 		"glass",
 		"glyphs",
+		"group",
 		"icons",
 		"identicon",
 		"initial-face",
