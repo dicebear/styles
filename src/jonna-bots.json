@@ -8700,37 +8700,6 @@
       "width": 200,
       "height": 200,
       "variants": {
-        "band": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M20 87c50-3.4 110-3.6 160-.6 1 4.6 1 10.6 0 17.2-50 2.8-110 3-160 .8C19 98 19 93 20 87",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".26"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M20 87c50-3.4 110-3.6 160-.6m-160 18c50 2.2 110 2 160-.8",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
-            }
-          ]
-        },
         "jaw": {
           "elements": [
             {
