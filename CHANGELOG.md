@@ -15,14 +15,27 @@ Versions track the DiceBear release line.
 
 ### Added
 
+- **New style: Birds.** One bird seen from the side, on a branch, a fence, a
+  wire or one of seven other perches. There are 5 bodies, 9 wings, 8 tails, 10
+  beaks and 6 crests. The breast can have a pattern such as bars or flecks, the
+  head a marking such as a cap or a mask. All birds look friendly. The smiling
+  eye hides the marking on the head with `hides`, so the style needs DiceBear
+  11.2. Hand-authored, CC0 1.0.
 - **New style: Jonna Bots.** A robot from the shoulders up, in the look of
   Jonna. The head is a machine such as a radio, a toaster or an oven, turned
   slightly to the left, and the face sits on a plate or screen in a second
-  color. There are 13 heads, 18 pairs of eyes, 14 mouths and 15 attachments for
-  the top of the head, from antennas to a propeller. Most faces are friendly.
+  color. There are 13 heads, 18 pairs of eyes, 14 mouths, 8 necks and 15 parts
+  on top of the head, from antennas to a propeller. Most faces are friendly.
   About 9 % have sad, worried or cross features, and `mood:positive` leaves them
   out. Some eyes hide the brows with `hides`, so the style needs DiceBear 11.2.
   Hand-authored, CC0 1.0.
+- **New style: Group.** Two to five rounded figures close together, as an avatar
+  for a team, a channel or a shared workspace. 16 layouts set how many there are
+  and who stands where. Each figure has its own color, shape and face, out of 11
+  shapes, 15 pairs of eyes and 11 mouths. In about 11 % of the groups at least
+  one figure looks sad or worried, and `mood:positive` leaves those faces out.
+  The colors use `minContrast`, so the style needs DiceBear 11.1. Hand-authored,
+  CC0 1.0.
 - **Jonna and Jonna Kids:** More expressions, hair and clothes. Jonna grows from
   154 to 189 variants, Jonna Kids from 126 to 151.
   - Both styles get the eyes `downward`, `happyTears`, `sad`, `sideways`,
@@ -51,6 +64,27 @@ Versions track the DiceBear release line.
   out.
 - **Jonna Kids:** The style needs DiceBear 11.2, because eyes with tears hide
   the glasses with `hides`.
+- **Initials:** Redrawn, so every seed looks different than in 11.2.1.
+  - The letters are white or almost black, whichever stands out more from the
+    background, and no longer tinted. With the default colors their contrast is
+    now at least 4.8 to 1, up from 3.1 to 1. They are also a little smaller and
+    heavier, so wide pairs such as WM keep their distance from the edge of a
+    round avatar.
+  - Behind the letters lies a quiet pattern in the tone of the background. The
+    new component `pattern` has the variants `planes` and `lines`, and the
+    components of the same names hold 14 and 6 motifs. `patternVariant` picks
+    one kind, `planesVariant` and `linesVariant` pick the motif, and
+    `patternProbability: 0` leaves a plain background.
+  - The background has 20 muted colors, 12 dark and 8 pale. They were chosen so
+    that any two can be told apart, also with red-green color blindness. A
+    custom `backgroundColor` works as before.
+
+### Removed
+
+- **Initials:** The component `initials` with its variants `default` and `alt`,
+  and with it the option `initialsVariant`. It switched the tint of the letters
+  off, and there is no tint any more. `lettersVariant`, `textColor`,
+  `fontFamily` and `fontWeight` stay.
 
 ## [11.2.1] - 2026-12-20
 

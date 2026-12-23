@@ -73,6 +73,14 @@ came from.
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                             |
 |  Source | [Custom Avatar](https://www.figma.com/community/file/881358461963645496)              |
 
+### Birds
+
+|    File | [src/birds.json](https://github.com/dicebear/styles/blob/main/src/birds.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Birds](https://www.dicebear.com)                                             |
+
 ### Blobs
 
 |    File | [src/blobs.json](https://github.com/dicebear/styles/blob/main/src/blobs.json) |
@@ -224,6 +232,14 @@ came from.
 |  Artist | [Matt Houser](https://x.com/mattkhouser)                                                                  |
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                                 |
 |  Source | [Abstract Avatars for All Creative Profile Use](https://www.figma.com/community/file/1249154526125777853) |
+
+### Group
+
+|    File | [src/group.json](https://github.com/dicebear/styles/blob/main/src/group.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Group](https://www.dicebear.com)                                             |
 
 ### Icons
 

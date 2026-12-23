@@ -88,6 +88,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>big-smile</c> avatar style.</summary>
         public static string BigSmile => Read("big-smile");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>birds</c> avatar style.</summary>
+        public static string Birds => Read("birds");
+
         /// <summary>Raw JSON definition of the DiceBear <c>blobs</c> avatar style.</summary>
         public static string Blobs => Read("blobs");
 
@@ -144,6 +147,9 @@ namespace DiceBear
 
         /// <summary>Raw JSON definition of the DiceBear <c>glyphs</c> avatar style.</summary>
         public static string Glyphs => Read("glyphs");
+
+        /// <summary>Raw JSON definition of the DiceBear <c>group</c> avatar style.</summary>
+        public static string Group => Read("group");
 
         /// <summary>Raw JSON definition of the DiceBear <c>icons</c> avatar style.</summary>
         public static string Icons => Read("icons");
@@ -303,6 +309,8 @@ namespace DiceBear
                     return BigEarsNeutral;
                 case "big-smile":
                     return BigSmile;
+                case "birds":
+                    return Birds;
                 case "blobs":
                     return Blobs;
                 case "bottts":
@@ -341,6 +349,8 @@ namespace DiceBear
                     return Glass;
                 case "glyphs":
                     return Glyphs;
+                case "group":
+                    return Group;
                 case "icons":
                     return Icons;
                 case "identicon":
@@ -451,6 +461,7 @@ namespace DiceBear
                 "big-ears",
                 "big-ears-neutral",
                 "big-smile",
+                "birds",
                 "blobs",
                 "bottts",
                 "bottts-neutral",
@@ -470,6 +481,7 @@ namespace DiceBear
                 "gaze-3d",
                 "glass",
                 "glyphs",
+                "group",
                 "icons",
                 "identicon",
                 "initial-face",

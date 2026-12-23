@@ -53,6 +53,10 @@
       "types": "./dist/big-smile.min.json",
       "default": "./dist/big-smile.min.json"
     },
+    "./birds.json": {
+      "types": "./dist/birds.min.json",
+      "default": "./dist/birds.min.json"
+    },
     "./blobs.json": {
       "types": "./dist/blobs.min.json",
       "default": "./dist/blobs.min.json"
@@ -128,6 +132,10 @@
     "./glyphs.json": {
       "types": "./dist/glyphs.min.json",
       "default": "./dist/glyphs.min.json"
+    },
+    "./group.json": {
+      "types": "./dist/group.min.json",
+      "default": "./dist/group.min.json"
     },
     "./icons.json": {
       "types": "./dist/icons.min.json",

@@ -113,42 +113,8 @@
               }
             },
             {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "casing"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".14"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
+              "name": "neck",
+              "type": "component"
             },
             {
               "name": "path",
@@ -330,42 +296,8 @@
               }
             },
             {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "casing"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".14"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
+              "name": "neck",
+              "type": "component"
             },
             {
               "name": "path",
@@ -465,42 +397,8 @@
               }
             },
             {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "casing"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".14"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
+              "name": "neck",
+              "type": "component"
             },
             {
               "name": "path",
@@ -622,42 +520,8 @@
               }
             },
             {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "casing"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".14"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
+              "name": "neck",
+              "type": "component"
             },
             {
               "name": "path",
@@ -846,42 +710,8 @@
               }
             },
             {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "casing"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".14"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
+              "name": "neck",
+              "type": "component"
             },
             {
               "name": "path",
@@ -1003,42 +833,8 @@
               }
             },
             {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "casing"
-                }
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
-                "fill": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "opacity": ".14"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
-                "fill": "none",
-                "stroke": {
-                  "type": "color",
-                  "name": "ink"
-                },
-                "stroke-width": "2.4",
-                "stroke-linecap": "round",
-                "stroke-linejoin": "round"
-              }
+              "name": "neck",
+              "type": "component"
             },
             {
               "name": "path",
@@ -6980,6 +6776,709 @@
           ],
           "tags": [
             "mood:positive"
+          ]
+        }
+      }
+    },
+    "neck": {
+      "width": 200,
+      "height": 200,
+      "variants": {
+        "bellows": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M84 120v16c-4.4 1.4-4.4 6-.2 7.6-5.4 1.4-5.6 6.4-1.2 8-5 1.4-6.73 4.86-4.6 7.4 7.85 9.35 37.97 9.19 46.4-.4 2.24-2.55.2-6-4.6-7.4 4.4-1.6 4.2-6.6-1.2-8 4.2-1.6 4-6.2-.4-7.4 0-4.8 0-9.8-.2-15.8-11-.6-23-.6-34 0",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M84 120v16c-4.4 1.4-4.4 6-.2 7.6-5.4 1.4-5.6 6.4-1.2 8-5 1.4-6.73 4.86-4.6 7.4 7.85 9.35 37.97 9.19 46.4-.4 2.24-2.55.2-6-4.6-7.4 4.4-1.6 4.2-6.6-1.2-8 4.2-1.6 4-6.2-.4-7.4 0-4.8 0-9.8-.2-15.8-11-.6-23-.6-34 0",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".26"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M83.8 143.6c10.2 3.2 24.2 3 34.8-.4m-36 8.4c11.4 3.8 26.4 3.6 37.2-.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ]
+        },
+        "clamp": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M81.4 118c.4 11 1.21 21.1-.2 29-.51 2.87-2.2 4.8-4.2 6.6 6 13 42 13.8 48.6-.6-2.2-1.6-3.79-3.57-4.2-6.4-1.1-7.54-.6-17.6-.2-28.6-13.2-.6-26.6-.6-39.8 0",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "botsNeck"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M81.4 118c.4 11 1.21 21.1-.2 29-.51 2.87-2.2 4.8-4.2 6.6 6 13 42 13.8 48.6-.6-2.2-1.6-3.79-3.57-4.2-6.4-1.1-7.54-.6-17.6-.2-28.6-13.2-.6-26.6-.6-39.8 0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#botsNeck)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M60 112h84v33c-15 3.6-29 4.8-43 4.6s-28-1.6-41-5z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79.6 142c14.73 1.38 29.02 1.09 43.2-.4 4.38-.46 4.6 8.4.4 9.4-14.2 3.4-29.3 4.06-43.8.6-4.44-1.06-4.19-10.01.2-9.6",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79.6 142c14.73 1.38 29.02 1.09 43.2-.4 4.38-.46 4.6 8.4.4 9.4-14.2 3.4-29.3 4.06-43.8.6-4.44-1.06-4.19-10.01.2-9.6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "botsClamp"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M79.6 142c14.73 1.38 29.02 1.09 43.2-.4 4.38-.46 4.6 8.4.4 9.4-14.2 3.4-29.3 4.06-43.8.6-4.44-1.06-4.19-10.01.2-9.6"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#botsClamp)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M60 112h84v33c-15 3.6-29 4.8-43 4.6s-28-1.6-41-5z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "collar": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M81 118c.4 13 .4 27-.2 38 11.2 7.4 29.2 7.4 40.8-.4-.6-10.6-.6-24.6-.2-37.6-13.4-.6-27-.6-40.4 0",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "botsNeck"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M81 118c.4 13 .4 27-.2 38 11.2 7.4 29.2 7.4 40.8-.4-.6-10.6-.6-24.6-.2-37.6-13.4-.6-27-.6-40.4 0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#botsNeck)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M60 112h84v33c-15 3.6-29 4.8-43 4.6s-28-1.6-41-5z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79.6 145.8c13.4 5.2 30.4 5 43.2-.6q.6 4.5 3 7.8c-6.8 14.4-42.8 13.6-49 .6 1.6-2.2 2.4-4.8 2.8-7.8",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M76.8 153.6c1.6-2.2 2.4-4.8 2.8-7.8 13.4 5.2 30.4 5 43.2-.6q.6 4.5 3 7.8",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ]
+        },
+        "funnel": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M83.6 118c.8 9 1.2 16.6 0 22.8-1.2 6-4 9.8-7 13.6 4.4 13 42.4 13.6 49.4-.6-3-3.6-6-7.4-7.2-13.2-1.2-6-.8-13.6 0-22.6-11.8-.6-23.4-.6-35.2 0",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "botsNeck"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M83.6 118c.8 9 1.2 16.6 0 22.8-1.2 6-4 9.8-7 13.6 4.4 13 42.4 13.6 49.4-.6-3-3.6-6-7.4-7.2-13.2-1.2-6-.8-13.6 0-22.6-11.8-.6-23.4-.6-35.2 0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#botsNeck)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M60 112h84v33c-15 3.6-29 4.8-43 4.6s-28-1.6-41-5z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M80.4 151.4c12.6 4.6 29 4.4 41.6-.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ]
+        },
+        "pipes": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M78.8 118c.4 10 .79 20.03-.2 29-.29 2.61-1 4.6-2 6.8 3 6 9.4 9.4 16.4 9.8-.4-15.6-.4-30.6-.2-45.6-4.8-.4-9.4-.4-14 0",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M109.6 118c.2 15 .2 30-.2 44.6 6.6 0 13.6-3.2 16.6-9.4-1-2.2-1.74-4.18-2-6.8-.92-9.36-.4-18.8 0-28.4q-7.2-.6-14.4 0",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M93.4 118q.6 24 0 48c5.2.6 10.6.6 15.6 0q-.6-24 0-48-7.8-.9-15.6 0",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "botsNeck"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M78.8 118c.4 10 .79 20.03-.2 29-.29 2.61-1 4.6-2 6.8 3 6 9.4 9.4 16.4 9.8-.4-15.6-.4-30.6-.2-45.6-4.8-.4-9.4-.4-14 0m30.8 0c.2 15 .2 30-.2 44.6 6.6 0 13.6-3.2 16.6-9.4-1-2.2-1.74-4.18-2-6.8-.92-9.36-.4-18.8 0-28.4q-7.2-.6-14.4 0m-16.2 0q.6 24 0 48c5.2.6 10.6.6 15.6 0q-.6-24 0-48-7.8-.9-15.6 0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#botsNeck)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M60 112h84v33c-15 3.6-29 4.8-43 4.6s-28-1.6-41-5z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M93.4 118q.6 24 0 48",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M109 166q-.6-24 0-48",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ]
+        },
+        "rings": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.6 9-.6 12-3.6 3.4-5.54 8.69-2.4 12.6 8.51 10.61 39.59 10.39 48-.6 2.89-3.77 1.2-9-2.2-12 4-3.4 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79 118c-3.4 6-3.2 11.6 1 15-4.6 3.6-4.77 9.24-.6 12 7.33 4.84 18.6 5.8 28.6 4.4 6-.8 11.21-1.87 14.8-4.4 4.29-3.03 3.8-8.4-.4-12 4-3.6 4-9 .6-15Z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79.4 145c7.6 4.4 18.6 5.8 28.6 4.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ]
+        },
+        "sleeve": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M81 118c.4 13 .4 27-.2 38 11.2 7.4 29.2 7.4 40.8-.4-.6-10.6-.6-24.6-.2-37.6-13.4-.6-27-.6-40.4 0",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M81 118c.4 13 .4 27-.2 38 11.2 7.4 29.2 7.4 40.8-.4-.6-10.6-.6-24.6-.2-37.6-13.4-.6-27-.6-40.4 0",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "opacity": ".14"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M81 118c.4 13 .4 27-.2 38",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M121.6 155.6c-.6-10.6-.6-24.6-.2-37.6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M79.6 149c13.4 5 30.4 4.8 43.2-.6.6 1.8 1.6 3.2 3 4.6-6.8 14.4-42.8 13.6-49 .6 1.4-1.4 2.2-3 2.8-4.6",
+                "fill": {
+                  "type": "color",
+                  "name": "casing"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M81.22 149.58c12.59 4.21 27.95 4.03 40.02-.56",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ]
+        },
+        "spring": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M77 153.6c8-6.2 40.6-6.8 48.6-.6-6.6 14.4-42.6 13.6-48.6.6",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82.8 140.6c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82.8 140.6c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82.8 148.8c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82.8 148.8c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82.8 157c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4",
+                "fill": {
+                  "type": "color",
+                  "name": "accent"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82.8 157c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "botsNeck"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M82.8 140.6c10.2-.11 25.1-2.97 35.8-5.6 4.76-1.17 6.29 5.03 2.2 6.6-11.57 4.45-26.81 5.91-37.2 5.4-5.01-.25-5.6-6.35-.8-6.4"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#botsNeck)"
+              },
+              "children": [
+                {
+                  "name": "path",
+                  "type": "element",
+                  "attributes": {
+                    "d": "M60 112h84v33c-15 3.6-29 4.8-43 4.6s-28-1.6-41-5z",
+                    "fill": {
+                      "type": "color",
+                      "name": "ink"
+                    },
+                    "opacity": ".14"
+                  }
+                }
+              ]
+            }
           ]
         }
       }

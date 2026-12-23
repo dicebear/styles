@@ -69,6 +69,9 @@ pub const BIG_EARS_NEUTRAL: &str = include_str!("src/big-ears-neutral.json");
 #[cfg(feature = "big-smile")]
 pub const BIG_SMILE: &str = include_str!("src/big-smile.json");
 
+#[cfg(feature = "birds")]
+pub const BIRDS: &str = include_str!("src/birds.json");
+
 #[cfg(feature = "blobs")]
 pub const BLOBS: &str = include_str!("src/blobs.json");
 
@@ -125,6 +128,9 @@ pub const GLASS: &str = include_str!("src/glass.json");
 
 #[cfg(feature = "glyphs")]
 pub const GLYPHS: &str = include_str!("src/glyphs.json");
+
+#[cfg(feature = "group")]
+pub const GROUP: &str = include_str!("src/group.json");
 
 #[cfg(feature = "icons")]
 pub const ICONS: &str = include_str!("src/icons.json");
@@ -275,6 +281,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "big-ears-neutral" => Some(BIG_EARS_NEUTRAL),
         #[cfg(feature = "big-smile")]
         "big-smile" => Some(BIG_SMILE),
+        #[cfg(feature = "birds")]
+        "birds" => Some(BIRDS),
         #[cfg(feature = "blobs")]
         "blobs" => Some(BLOBS),
         #[cfg(feature = "bottts")]
@@ -313,6 +321,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "glass" => Some(GLASS),
         #[cfg(feature = "glyphs")]
         "glyphs" => Some(GLYPHS),
+        #[cfg(feature = "group")]
+        "group" => Some(GROUP),
         #[cfg(feature = "icons")]
         "icons" => Some(ICONS),
         #[cfg(feature = "identicon")]
@@ -425,6 +435,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("big-ears-neutral");
     #[cfg(feature = "big-smile")]
     v.push("big-smile");
+    #[cfg(feature = "birds")]
+    v.push("birds");
     #[cfg(feature = "blobs")]
     v.push("blobs");
     #[cfg(feature = "bottts")]
@@ -463,6 +475,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("glass");
     #[cfg(feature = "glyphs")]
     v.push("glyphs");
+    #[cfg(feature = "group")]
+    v.push("group");
     #[cfg(feature = "icons")]
     v.push("icons");
     #[cfg(feature = "identicon")]
