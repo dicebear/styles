@@ -1,0 +1,6114 @@
+{
+  "$schema": "https://cdn.hopjs.net/npm/@dicebear/schema@3.2.0/dist/definition.min.json",
+  "$comment": "Hand-authored definition (no Figma source).",
+  "meta": {
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "text": "„Group” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+    },
+    "creator": {
+      "name": "DiceBear",
+      "url": "https://www.dicebear.com"
+    },
+    "source": {
+      "name": "Group",
+      "url": "https://www.dicebear.com"
+    }
+  },
+  "canvas": {
+    "elements": [
+      {
+        "name": "layout",
+        "type": "component"
+      }
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "attributes": {
+    "fill": "none",
+    "shape-rendering": "auto"
+  },
+  "components": {
+    "cheeksFive": {
+      "extends": "cheeksOne"
+    },
+    "cheeksFour": {
+      "extends": "cheeksOne"
+    },
+    "cheeksOne": {
+      "width": 36,
+      "height": 12,
+      "probability": 16,
+      "variants": {
+        "blush": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M3 4.8a3.2 2.2 0 1 1 6.4 0 3.2 2.2 0 1 1-6.4 0m23.6 0a3.2 2.2 0 1 1 6.4 0 3.2 2.2 0 1 1-6.4 0",
+                "fill": "#ff4d6d",
+                "fill-opacity": ".4"
+              }
+            }
+          ]
+        },
+        "freckles": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M3 3.8a.8.8 0 1 1 1.6 0 .8.8 0 0 1-1.6 0m2.6 2a.8.8 0 1 1 1.6 0 .8.8 0 1 1-1.6 0m2.2-2a.8.8 0 1 1 1.6 0 .8.8 0 1 1-1.6 0m18.8 0a.8.8 0 1 1 1.6 0 .8.8 0 1 1-1.6 0m2.2 2a.8.8 0 1 1 1.6 0 .8.8 0 1 1-1.6 0m2.6-2a.8.8 0 1 1 1.6 0 .8.8 0 1 1-1.6 0",
+                "fill": "#000",
+                "fill-opacity": ".3"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "cheeksThree": {
+      "extends": "cheeksOne"
+    },
+    "cheeksTwo": {
+      "extends": "cheeksOne"
+    },
+    "eyesFive": {
+      "extends": "eyesOne"
+    },
+    "eyesFour": {
+      "extends": "eyesOne"
+    },
+    "eyesOne": {
+      "width": 36,
+      "height": 20,
+      "variants": {
+        "arcs": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7 11.3a3.9 3.9 0 0 1 6.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.2 11.3a3.9 3.9 0 0 1 6.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 1.2,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "asleep": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7 8.7a3.9 3.9 0 0 0 6.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.2 8.7a3.9 3.9 0 0 0 6.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.6,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "bars": {
+          "elements": [
+            {
+              "name": "rect",
+              "type": "element",
+              "attributes": {
+                "x": "8.9",
+                "y": "6.6",
+                "width": "3",
+                "height": "6.8",
+                "rx": "1.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "rect",
+              "type": "element",
+              "attributes": {
+                "x": "24.1",
+                "y": "6.6",
+                "width": "3",
+                "height": "6.8",
+                "rx": "1.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "brows": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10.8",
+                "r": "2.4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "25.6",
+                "cy": "10.8",
+                "r": "2.4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M13.2 5.4q-2.8-1.8-5.6 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.8 5.4q2.8-1.8 5.6 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.8,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "calm": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7.4 10h6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.6 10h6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.5,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "close": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "12.8",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "23.2",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "dots": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "25.6",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "weight": 2,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "ovals": {
+          "elements": [
+            {
+              "name": "ellipse",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10",
+                "rx": "2.3",
+                "ry": "3.4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "ellipse",
+              "type": "element",
+              "attributes": {
+                "cx": "25.6",
+                "cy": "10",
+                "rx": "2.3",
+                "ry": "3.4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "weight": 2,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "roundGlasses": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10",
+                "r": "5.2",
+                "fill": "#fff",
+                "fill-opacity": ".5",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.8"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "25.6",
+                "cy": "10",
+                "r": "5.2",
+                "fill": "#fff",
+                "fill-opacity": ".5",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.8"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M15.6 9.2q2.4-1.2 4.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.8",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M8 10.9a2.8 2.8 0 0 1 4.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.1",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M23.2 10.9a2.8 2.8 0 0 1 4.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.1",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.7,
+          "tags": [
+            "mood:positive",
+            "eyewear:glasses"
+          ]
+        },
+        "squareGlasses": {
+          "elements": [
+            {
+              "name": "rect",
+              "type": "element",
+              "attributes": {
+                "x": "5.1",
+                "y": "5.7",
+                "width": "10.6",
+                "height": "8.6",
+                "rx": "2.4",
+                "fill": "#fff",
+                "fill-opacity": ".5",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.8"
+              }
+            },
+            {
+              "name": "rect",
+              "type": "element",
+              "attributes": {
+                "x": "20.3",
+                "y": "5.7",
+                "width": "10.6",
+                "height": "8.6",
+                "rx": "2.4",
+                "fill": "#fff",
+                "fill-opacity": ".5",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.8"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M15.7 10h4.6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10",
+                "r": "2",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "25.6",
+                "cy": "10",
+                "r": "2",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "weight": 0.5,
+          "tags": [
+            "mood:positive",
+            "eyewear:glasses"
+          ]
+        },
+        "squint": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m7.8 7.2 5 2.8-5 2.8",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m28.2 7.2-5 2.8 5 2.8",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.6,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "sunglasses": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M6.4 7.4h23.2",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.4",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M5.2 7h10.4v3a5.2 4.6 0 0 1-10.4 0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M20.4 7h10.4v3a5.2 4.6 0 0 1-10.4 0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "weight": 0.35,
+          "tags": [
+            "mood:positive",
+            "eyewear:sunglasses"
+          ]
+        },
+        "wide": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "8.4",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "27.6",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "wink": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10",
+                "r": "2.5",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M22.2 11.3a3.9 3.9 0 0 1 6.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.8,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "worried": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10.4",
+                "cy": "10.8",
+                "r": "2.4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "25.6",
+                "cy": "10.8",
+                "r": "2.4",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m13 4.2-5.2 2",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m23 4.2 5.2 2",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.25,
+          "tags": [
+            "mood:negative"
+          ]
+        }
+      }
+    },
+    "eyesThree": {
+      "extends": "eyesOne"
+    },
+    "eyesTwo": {
+      "extends": "eyesOne"
+    },
+    "layout": {
+      "width": 100,
+      "height": 100,
+      "variants": {
+        "bigSmall": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(1.5 0 0 1.5 -7 10)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.1 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.2 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.05 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.86 0 0 .86 50.32 59.78)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(9.8 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(9.6 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(15.9 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "diamond": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.9 0 0 .9 23 2.7)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.9 0 0 .9 -2.2 31.2)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.88 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.96 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18.84 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.9 0 0 .9 48.2 34.2)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.12 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.04 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(17.16 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.82 0 0 .82 25.44 65.36)"
+              },
+              "children": [
+                {
+                  "name": "shapeFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            }
+          ],
+          "weight": 1.5
+        },
+        "even": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 27.22 12.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 -1.08 32.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.32 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.44 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.26 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 55.52 38.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.68 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.56 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.74 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "five": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.74 0 0 .74 -.92 18.52)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.1 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.2 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.05 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.74 0 0 .74 56.48 22.52)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.9 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.8 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.95 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.74 0 0 .74 27.78 6.52)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.88 0 0 .88 4.96 58.74)"
+              },
+              "children": [
+                {
+                  "name": "shapeFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.32 26)"
+                  }
+                },
+                {
+                  "name": "eyesFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.44 12)"
+                  }
+                },
+                {
+                  "name": "mouthFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.26 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.88 0 0 .88 40.36 61.24)"
+              },
+              "children": [
+                {
+                  "name": "shapeFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.68 26)"
+                  }
+                },
+                {
+                  "name": "eyesFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.56 12)"
+                  }
+                },
+                {
+                  "name": "mouthFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.74 24)"
+                  }
+                }
+              ]
+            }
+          ],
+          "weight": 1.5
+        },
+        "four": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.98 0 0 .98 .66 7.04)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.32 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.44 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.26 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.98 0 0 .98 40.56 11.04)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.68 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.56 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.74 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(-3.56 49.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.1 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.2 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.05 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(39.34 54.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.9 26)"
+                  }
+                },
+                {
+                  "name": "eyesFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.8 12)"
+                  }
+                },
+                {
+                  "name": "mouthFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.95 24)"
+                  }
+                }
+              ]
+            }
+          ],
+          "weight": 1.5
+        },
+        "huddle": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(1.1 0 0 1.1 5.2 7.8)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.66 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.72 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18.63 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.86 0 0 .86 50.12 26.28)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.46 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.32 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.53 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.85 0 0 .85 -1.8 60.3)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.54 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.68 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.47 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "middle": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.96 0 0 .96 -2.68 15.08)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.54 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.68 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.47 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.96 0 0 .96 45.12 21.08)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.46 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.32 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.53 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(20 54)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "nest": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(-3.56 11.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.1 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.2 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.05 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(39.34 17.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.9 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.8 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.95 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.84 0 0 .84 25.08 60.82)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "pair": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(-4.28 17.68)scale(1.16)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.66 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.72 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18.63 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(43 36)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.02 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(9.84 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.11 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "pairTwo": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(34.72 17.68)scale(1.16)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.34 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.28 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(17.37 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(-3 36)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.98 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(14.16 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.89 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "peek": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(-24.16 13.96)scale(1.52)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(14.2 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(14.4 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(20.1 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(39.44 40.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.24 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.08 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.32 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "smallBig": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(1.5 0 0 1.5 17 10)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.9 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.8 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.95 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.86 0 0 .86 -1.88 59.78)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(14.2 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(14.4 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(20.1 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "steps": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 55.52 10.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.56 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.52 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(17.58 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 27.22 29.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.66 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.72 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18.63 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 -1.08 48.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.76 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.92 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.68 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "stepsDown": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 -1.08 10.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.44 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12.48 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18.42 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 27.22 29.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.34 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(11.28 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(17.37 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.76 0 0 .76 55.52 48.48)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.24 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.08 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.32 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "tower": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(1.3 0 0 1.3 11 5.4)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.94 0 0 .94 -2.52 56.12)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.76 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.92 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.68 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "matrix(.94 0 0 .94 46.08 60.12)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.24 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.08 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.32 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "trio": {
+          "elements": [
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(18.5 7.9)scale(1.05)"
+              },
+              "children": [
+                {
+                  "name": "shapeOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 26)"
+                  }
+                },
+                {
+                  "name": "eyesOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(12 12)"
+                  }
+                },
+                {
+                  "name": "mouthOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(18 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(-3.56 49.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.54 26)"
+                  }
+                },
+                {
+                  "name": "eyesTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(13.68 12)"
+                  }
+                },
+                {
+                  "name": "mouthTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(19.47 24)"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "transform": "translate(39.34 54.86)scale(1.07)"
+              },
+              "children": [
+                {
+                  "name": "shapeThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(-2)"
+                  }
+                },
+                {
+                  "name": "cheeksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.46 26)"
+                  }
+                },
+                {
+                  "name": "eyesThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(10.32 12)"
+                  }
+                },
+                {
+                  "name": "mouthThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(16.53 24)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "marksFive": {
+      "extends": "marksOne"
+    },
+    "marksFour": {
+      "extends": "marksOne"
+    },
+    "marksOne": {
+      "width": 64,
+      "height": 132,
+      "probability": 22,
+      "variants": {
+        "band": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M-4 47h70v7H-4Z",
+                "fill": "#fff",
+                "fill-opacity": ".4"
+              }
+            }
+          ]
+        },
+        "collar": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M-4 46.4q34 5.6 70 0v4.8q-36 5.6-70 0Z",
+                "fill": "#fff",
+                "fill-opacity": ".4"
+              }
+            }
+          ]
+        },
+        "dipped": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M-4 47h70v90H-4Z",
+                "fill": "#fff",
+                "fill-opacity": ".34"
+              }
+            }
+          ]
+        },
+        "stripes": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M-4 47h70v4.6H-4Zm0 10h70v4.6H-4Zm0 10h70v4.6H-4Zm0 10h70v4.6H-4Zm0 10h70v4.6H-4Zm0 10h70v4.6H-4Zm0 10h70v4.6H-4Z",
+                "fill": "#fff",
+                "fill-opacity": ".36"
+              }
+            }
+          ]
+        },
+        "wavy": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M-3.4 49.4q4.8-3.6 9.4 0t9.4 0 9.4 0 9.4 0 9.4 0 9.4 0 9.4 0V140H-3.4Z",
+                "fill": "#fff",
+                "fill-opacity": ".34"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "marksThree": {
+      "extends": "marksOne"
+    },
+    "marksTwo": {
+      "extends": "marksOne"
+    },
+    "mouthFive": {
+      "extends": "mouthOne"
+    },
+    "mouthFour": {
+      "extends": "mouthOne"
+    },
+    "mouthOne": {
+      "width": 24,
+      "height": 20,
+      "variants": {
+        "beam": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M5.6 6.8a7.2 7.2 0 0 0 12.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "cat": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7.2 7.4a2.4 2.4 0 0 0 4.8 0 2.4 2.4 0 0 0 4.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.7,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "flat": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M8.6 8.4h6.8",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.3,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "frown": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M8 10a5.4 5.4 0 0 1 8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.2,
+          "tags": [
+            "mood:negative"
+          ]
+        },
+        "grin": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M5.8 6.6h12.4Q17.6 13 12 13T5.8 6.6Z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M6.6 7.3h10.8V9H6.6Z",
+                "fill": "#fff"
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "laugh": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7 6.6h10a5 5.4 0 0 1-10 0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.4",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 1.6,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "oh": {
+          "elements": [
+            {
+              "name": "ellipse",
+              "type": "element",
+              "attributes": {
+                "cx": "12",
+                "cy": "9",
+                "rx": "2.2",
+                "ry": "2.8",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                }
+              }
+            }
+          ],
+          "weight": 0.4,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "smile": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7.6 7.4a5.5 5.5 0 0 0 8.8 0",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 2,
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "smirk": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M8.2 9.2q5.8.4 8-2.4",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.7",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "tongue": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M7 6.6h10a5 5.4 0 0 1-10 0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "1.4",
+                "stroke-linejoin": "round"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M9.1 10.8q2.9-2.8 5.8 0-2.9 2.6-5.8 0",
+                "fill": "#f2707a"
+              }
+            }
+          ],
+          "tags": [
+            "mood:positive"
+          ]
+        },
+        "wavy": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M6.8 9q1.8-2.8 3.5-.6t3.4 0 3.5-.6",
+                "fill": "none",
+                "stroke": {
+                  "type": "color",
+                  "name": "ink"
+                },
+                "stroke-width": "2.3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }
+            }
+          ],
+          "weight": 0.3,
+          "tags": [
+            "mood:positive"
+          ]
+        }
+      }
+    },
+    "mouthThree": {
+      "extends": "mouthOne"
+    },
+    "mouthTwo": {
+      "extends": "mouthOne"
+    },
+    "shapeFive": {
+      "width": 64,
+      "height": 132,
+      "variants": {
+        "arch": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-arch"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-arch)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "block": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-block"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-block)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "cone": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-cone"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-cone)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "drop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-drop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-drop)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "gumdrop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-gumdrop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-gumdrop)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "leaf": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-leaf"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-leaf)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "puffs": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-puffs"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-puffs)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "quarter": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-quarter"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-quarter)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "ripple": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-ripple"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-ripple)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-slope"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-slope)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "twin": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFive-twin"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFive"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFive-twin)"
+              },
+              "children": [
+                {
+                  "name": "marksFive",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "shapeFour": {
+      "width": 64,
+      "height": 132,
+      "variants": {
+        "arch": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-arch"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-arch)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "block": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-block"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-block)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "cone": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-cone"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-cone)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "drop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-drop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-drop)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "gumdrop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-gumdrop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-gumdrop)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "leaf": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-leaf"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-leaf)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "puffs": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-puffs"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-puffs)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "quarter": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-quarter"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-quarter)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "ripple": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-ripple"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-ripple)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-slope"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-slope)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "twin": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupFour-twin"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureFour"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupFour-twin)"
+              },
+              "children": [
+                {
+                  "name": "marksFour",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "shapeOne": {
+      "width": 64,
+      "height": 132,
+      "variants": {
+        "arch": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-arch"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-arch)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "block": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-block"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-block)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "cone": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-cone"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-cone)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "drop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-drop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-drop)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "gumdrop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-gumdrop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-gumdrop)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "leaf": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-leaf"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-leaf)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "puffs": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-puffs"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-puffs)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "quarter": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-quarter"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-quarter)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "ripple": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-ripple"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-ripple)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-slope"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-slope)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "twin": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupOne-twin"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureOne"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupOne-twin)"
+              },
+              "children": [
+                {
+                  "name": "marksOne",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "shapeThree": {
+      "width": 64,
+      "height": 132,
+      "variants": {
+        "arch": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-arch"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-arch)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "block": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-block"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-block)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "cone": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-cone"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-cone)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "drop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-drop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-drop)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "gumdrop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-gumdrop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-gumdrop)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "leaf": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-leaf"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-leaf)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "puffs": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-puffs"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-puffs)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "quarter": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-quarter"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-quarter)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "ripple": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-ripple"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-ripple)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-slope"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-slope)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "twin": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupThree-twin"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureThree"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupThree-twin)"
+              },
+              "children": [
+                {
+                  "name": "marksThree",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "shapeTwo": {
+      "width": 64,
+      "height": 132,
+      "variants": {
+        "arch": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-arch"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V24a22 22 0 0 1 44 0v106Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-arch)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "block": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-block"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13A11 11 0 0 1 21 2h22a11 11 0 0 1 11 11v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-block)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "cone": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-cone"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V84l5-72.6C15.43 5.13 18.87 2 25 2h14c6.13 0 9.57 3.13 10 9.4L54 84v46Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-cone)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "drop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-drop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30c0-6.67 2.27-12.39 7-17l8-7.8c4.46-4.35 9.54-4.35 14 0l8 7.8c4.73 4.61 7 10.33 7 17v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-drop)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "gumdrop": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-gumdrop"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V74c0-20 1.6-36 4-50C16.4 9.6 22 2 32 2s15.6 7.6 18 22c2.4 14 4 30 4 50v56Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-gumdrop)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "leaf": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-leaf"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V14c0-8.4 5.4-12 16-12a28 28 0 0 1 28 28v100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-leaf)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "puffs": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-puffs"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V18a10 10 0 0 1 12.32-9.73 10.6 10.6 0 0 1 19.36 0A10 10 0 0 1 54 18v112Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-puffs)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "quarter": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-quarter"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V30A28 28 0 0 1 38 2c10.6 0 16 3.6 16 12v116Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-quarter)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "ripple": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-ripple"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V17C10 7 14 2 21 2c8 0 12 6 21 6 8 0 12 4.6 12 13v109Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-ripple)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-slope"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V26c0-6.67 3.04-11.1 9-13.6l21-8.8c9.14-3.83 14-.2 14 9.4v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-slope)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "twin": {
+          "elements": [
+            {
+              "name": "defs",
+              "type": "element",
+              "children": [
+                {
+                  "name": "clipPath",
+                  "type": "element",
+                  "attributes": {
+                    "id": "groupTwo-twin"
+                  },
+                  "children": [
+                    {
+                      "name": "path",
+                      "type": "element",
+                      "attributes": {
+                        "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                        "fill": "#000"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M10 130V13c0-7.2 4.6-11 10.6-11C27 2 28 7.4 32 7.4S37 2 43.4 2C49.4 2 54 5.8 54 13v117Z",
+                "fill": {
+                  "type": "color",
+                  "name": "figureTwo"
+                }
+              }
+            },
+            {
+              "name": "g",
+              "type": "element",
+              "attributes": {
+                "clip-path": "url(#groupTwo-twin)"
+              },
+              "children": [
+                {
+                  "name": "marksTwo",
+                  "type": "component",
+                  "attributes": {
+                    "transform": "translate(2)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "colors": {
+    "background": {
+      "values": [
+        "#e1f9f7",
+        "#e8f9e7",
+        "#eaf3fd",
+        "#f4effe",
+        "#fcf5db",
+        "#ffeff3",
+        "#fff1e6"
+      ]
+    },
+    "figureFive": {
+      "values": [
+        "#51bcb0",
+        "#588cda",
+        "#8dceee",
+        "#9773d0",
+        "#b4d675",
+        "#b6f1d6",
+        "#cdb4eb",
+        "#e0615c",
+        "#e484b3",
+        "#f18d57",
+        "#f8e281",
+        "#fdd5b7"
+      ],
+      "minContrast": {
+        "background": 1.15,
+        "figureTwo": 1.2,
+        "figureThree": 1.2,
+        "figureFour": 1.2
+      },
+      "notEqualTo": [
+        "figureOne"
+      ]
+    },
+    "figureFour": {
+      "values": [
+        "#51bcb0",
+        "#588cda",
+        "#8dceee",
+        "#9773d0",
+        "#b4d675",
+        "#b6f1d6",
+        "#cdb4eb",
+        "#e0615c",
+        "#e484b3",
+        "#f18d57",
+        "#f8e281",
+        "#fdd5b7"
+      ],
+      "minContrast": {
+        "background": 1.15,
+        "figureOne": 1.2,
+        "figureTwo": 1.2,
+        "figureThree": 1.2
+      }
+    },
+    "figureOne": {
+      "values": [
+        "#51bcb0",
+        "#588cda",
+        "#8dceee",
+        "#9773d0",
+        "#b4d675",
+        "#b6f1d6",
+        "#cdb4eb",
+        "#e0615c",
+        "#e484b3",
+        "#f18d57",
+        "#f8e281",
+        "#fdd5b7"
+      ],
+      "minContrast": {
+        "background": 1.15
+      }
+    },
+    "figureThree": {
+      "values": [
+        "#51bcb0",
+        "#588cda",
+        "#8dceee",
+        "#9773d0",
+        "#b4d675",
+        "#b6f1d6",
+        "#cdb4eb",
+        "#e0615c",
+        "#e484b3",
+        "#f18d57",
+        "#f8e281",
+        "#fdd5b7"
+      ],
+      "minContrast": {
+        "background": 1.15,
+        "figureOne": 1.2,
+        "figureTwo": 1.2
+      }
+    },
+    "figureTwo": {
+      "values": [
+        "#51bcb0",
+        "#588cda",
+        "#8dceee",
+        "#9773d0",
+        "#b4d675",
+        "#b6f1d6",
+        "#cdb4eb",
+        "#e0615c",
+        "#e484b3",
+        "#f18d57",
+        "#f8e281",
+        "#fdd5b7"
+      ],
+      "minContrast": {
+        "background": 1.15,
+        "figureOne": 1.2
+      }
+    },
+    "ink": {
+      "values": [
+        "#231a36"
+      ]
+    }
+  }
+}

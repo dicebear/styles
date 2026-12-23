@@ -225,6 +225,14 @@ came from.
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                                 |
 |  Source | [Abstract Avatars for All Creative Profile Use](https://www.figma.com/community/file/1249154526125777853) |
 
+### Group
+
+|    File | [src/group.json](https://github.com/dicebear/styles/blob/main/src/group.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Group](https://www.dicebear.com)                                             |
+
 ### Icons
 
 |    File | [src/icons.json](https://github.com/dicebear/styles/blob/main/src/icons.json) |

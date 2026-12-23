@@ -129,6 +129,10 @@
       "types": "./dist/glyphs.min.json",
       "default": "./dist/glyphs.min.json"
     },
+    "./group.json": {
+      "types": "./dist/group.min.json",
+      "default": "./dist/group.min.json"
+    },
     "./icons.json": {
       "types": "./dist/icons.min.json",
       "default": "./dist/icons.min.json"

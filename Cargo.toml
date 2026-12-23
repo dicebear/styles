@@ -55,6 +55,7 @@ all = [
   "gaze-3d",
   "glass",
   "glyphs",
+  "group",
   "icons",
   "identicon",
   "initial-face",
@@ -128,6 +129,7 @@ gaze = []
 gaze-3d = []
 glass = []
 glyphs = []
+group = []
 icons = []
 identicon = []
 initial-face = []

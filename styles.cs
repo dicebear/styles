@@ -145,6 +145,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>glyphs</c> avatar style.</summary>
         public static string Glyphs => Read("glyphs");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>group</c> avatar style.</summary>
+        public static string Group => Read("group");
+
         /// <summary>Raw JSON definition of the DiceBear <c>icons</c> avatar style.</summary>
         public static string Icons => Read("icons");
 
@@ -341,6 +344,8 @@ namespace DiceBear
                     return Glass;
                 case "glyphs":
                     return Glyphs;
+                case "group":
+                    return Group;
                 case "icons":
                     return Icons;
                 case "identicon":
@@ -470,6 +475,7 @@ namespace DiceBear
                 "gaze-3d",
                 "glass",
                 "glyphs",
+                "group",
                 "icons",
                 "identicon",
                 "initial-face",

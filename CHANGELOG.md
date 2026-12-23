@@ -23,6 +23,13 @@ Versions track the DiceBear release line.
   About 9 % have sad, worried or cross features, and `mood:positive` leaves them
   out. Some eyes hide the brows with `hides`, so the style needs DiceBear 11.2.
   Hand-authored, CC0 1.0.
+- **New style: Group.** Two to five rounded figures close together, as an avatar
+  for a team, a channel or a shared workspace. 16 layouts set how many there are
+  and who stands where. Each figure has its own color, shape and face, out of 11
+  shapes, 15 pairs of eyes and 11 mouths. In about 11 % of the groups at least
+  one figure looks sad or worried, and `mood:positive` leaves those faces out.
+  The colors use `minContrast`, so the style needs DiceBear 11.1. Hand-authored,
+  CC0 1.0.
 
 ## [11.2.1] - 2026-12-20
 
