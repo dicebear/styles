@@ -139,7 +139,10 @@ while PyPI publishes `10.2.0rc1`.
 On the tag, the workflow:
 
 1. Validates every file in `src/` and builds the minified dist files.
-2. Publishes to npm with provenance (`@dicebear/styles`).
+2. Publishes to npm with provenance (`@dicebear/styles`). Prereleases go out as
+   `next`, releases from the default branch as `latest`, and releases from any
+   other branch as `v<major>-lts`, so a fix for an older major does not replace
+   `latest`. Make the new branch the default before you release a new major.
 3. Builds the data-only wheel from `src/` and publishes to PyPI via Trusted
    Publishing (`dicebear-styles`).
 4. Publishes the Rust crate to crates.io via Trusted Publishing
