@@ -88,6 +88,9 @@ namespace DiceBear
         /// <summary>Raw JSON definition of the DiceBear <c>big-smile</c> avatar style.</summary>
         public static string BigSmile => Read("big-smile");
 
+        /// <summary>Raw JSON definition of the DiceBear <c>birds</c> avatar style.</summary>
+        public static string Birds => Read("birds");
+
         /// <summary>Raw JSON definition of the DiceBear <c>blobs</c> avatar style.</summary>
         public static string Blobs => Read("blobs");
 
@@ -303,6 +306,8 @@ namespace DiceBear
                     return BigEarsNeutral;
                 case "big-smile":
                     return BigSmile;
+                case "birds":
+                    return Birds;
                 case "blobs":
                     return Blobs;
                 case "bottts":
@@ -451,6 +456,7 @@ namespace DiceBear
                 "big-ears",
                 "big-ears-neutral",
                 "big-smile",
+                "birds",
                 "blobs",
                 "bottts",
                 "bottts-neutral",

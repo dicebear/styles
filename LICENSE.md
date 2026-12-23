@@ -73,6 +73,14 @@ came from.
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                             |
 |  Source | [Custom Avatar](https://www.figma.com/community/file/881358461963645496)              |
 
+### Birds
+
+|    File | [src/birds.json](https://github.com/dicebear/styles/blob/main/src/birds.json) |
+| ------: | :---------------------------------------------------------------------------- |
+|  Artist | [DiceBear](https://www.dicebear.com)                                          |
+| License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)                 |
+|  Source | [Birds](https://www.dicebear.com)                                             |
+
 ### Blobs
 
 |    File | [src/blobs.json](https://github.com/dicebear/styles/blob/main/src/blobs.json) |
