@@ -37,6 +37,30 @@ Versions track the DiceBear release line.
   The colors use `minContrast`, so the style needs DiceBear 11.1. Hand-authored,
   CC0 1.0.
 
+### Changed
+
+- **Initials:** Redrawn, so every seed looks different than in 11.2.1.
+  - The letters are white or almost black, whichever stands out more from the
+    background, and no longer tinted. With the default colors their contrast is
+    now at least 4.8 to 1, up from 3.1 to 1. They are also a little smaller and
+    heavier, so wide pairs such as WM keep their distance from the edge of a
+    round avatar.
+  - Behind the letters lies a quiet pattern in the tone of the background. The
+    new component `pattern` has the variants `planes` and `lines`, and the
+    components of the same names hold 14 and 6 motifs. `patternVariant` picks
+    one kind, `planesVariant` and `linesVariant` pick the motif, and
+    `patternProbability: 0` leaves a plain background.
+  - The background has 20 muted colors, 12 dark and 8 pale. They were chosen so
+    that any two can be told apart, also with red-green color blindness. A
+    custom `backgroundColor` works as before.
+
+### Removed
+
+- **Initials:** The component `initials` with its variants `default` and `alt`,
+  and with it the option `initialsVariant`. It switched the tint of the letters
+  off, and there is no tint any more. `lettersVariant`, `textColor`,
+  `fontFamily` and `fontWeight` stay.
+
 ## [11.2.1] - 2026-12-20
 
 A patch release that redraws the turban in Jonna and Jonna Kids. Both styles
