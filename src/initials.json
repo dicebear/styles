@@ -35,546 +35,6 @@
     "shape-rendering": "auto"
   },
   "components": {
-    "pattern": {
-      "width": 100,
-      "height": 100,
-      "variants": {
-        "planes": {
-          "elements": [
-            {
-              "name": "planes",
-              "type": "component"
-            }
-          ],
-          "weight": 7
-        },
-        "lines": {
-          "elements": [
-            {
-              "name": "lines",
-              "type": "component"
-            }
-          ],
-          "weight": 3
-        }
-      }
-    },
-    "planes": {
-      "width": 100,
-      "height": 100,
-      "variants": {
-        "slope": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m0 96 100-62v66H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "slopes": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m0 78 100-62v84H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m0 112 100-62v50H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "descent": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m0 34 100 62v4H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "fold": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 0h100L0 100Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "rise": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M62 0h38v100H28Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "rises": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M48 0h52v100H14Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M82 0h18v100H48Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "corner": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "100",
-                "cy": "0",
-                "r": "68",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "corners": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "100",
-                "cy": "0",
-                "r": "82",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "100",
-                "cy": "0",
-                "r": "50",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "base": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "0",
-                "cy": "100",
-                "r": "68",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "bases": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "0",
-                "cy": "100",
-                "r": "82",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "0",
-                "cy": "100",
-                "r": "50",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "horizon": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "50",
-                "cy": "134",
-                "r": "80",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "hills": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "10",
-                "cy": "118",
-                "r": "68",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "98",
-                "cy": "124",
-                "r": "66",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "columns": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M36 0h64v100H36Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M68 0h32v100H68Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        },
-        "levels": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 36h100v64H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 68h100v32H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".09"
-              }
-            }
-          ]
-        }
-      }
-    },
-    "lines": {
-      "width": 100,
-      "height": 100,
-      "variants": {
-        "slope": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m0 96 100-62v66H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".05"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "m0 96 100-62M8.06 100 100 43m-77.42 57L100 52m-62.9 48L100 61m-48.39 39L100 70m-33.87 30L100 79m-19.35 21L100 88m-4.84 12 4.84-3",
-                "stroke": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "stroke-width": "1.6",
-                "stroke-opacity": ".15"
-              }
-            }
-          ]
-        },
-        "rise": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M62 0h38v100H28Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".05"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M62 0 28 100M71 0 37 100M80 0 46 100M89 0 55 100M98 0 64 100m36-79.41L73 100m27-52.94L82 100m18-26.47L91 100",
-                "stroke": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "stroke-width": "1.6",
-                "stroke-opacity": ".15"
-              }
-            }
-          ]
-        },
-        "levels": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 70h100v30H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".05"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 70h100M0 77h100M0 84h100M0 91h100M0 98h100",
-                "stroke": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "stroke-width": "1.6",
-                "stroke-opacity": ".15"
-              }
-            }
-          ]
-        },
-        "corner": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "100",
-                "cy": "0",
-                "r": "67",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".05"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M87 0a13 13 0 0 1 26 0 13 13 0 0 1-26 0Zm-9 0a22 22 0 0 1 44 0 22 22 0 0 1-44 0Zm-9 0a31 31 0 0 1 62 0 31 31 0 0 1-62 0Zm-9 0a40 40 0 0 1 80 0 40 40 0 0 1-80 0Zm-9 0a49 49 0 0 1 98 0 49 49 0 0 1-98 0Zm-9 0a58 58 0 0 1 116 0A58 58 0 0 1 42 0Zm-9 0a67 67 0 0 1 134 0A67 67 0 0 1 33 0Z",
-                "stroke": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "stroke-width": "1.6",
-                "stroke-opacity": ".15"
-              }
-            }
-          ]
-        },
-        "base": {
-          "elements": [
-            {
-              "name": "circle",
-              "type": "element",
-              "attributes": {
-                "cx": "0",
-                "cy": "100",
-                "r": "67",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".05"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M-13 100a13 13 0 0 1 26 0 13 13 0 0 1-26 0Zm-9 0a22 22 0 0 1 44 0 22 22 0 0 1-44 0Zm-9 0a31 31 0 0 1 62 0 31 31 0 0 1-62 0Zm-9 0a40 40 0 0 1 80 0 40 40 0 0 1-80 0Zm-9 0a49 49 0 0 1 98 0 49 49 0 0 1-98 0Zm-9 0a58 58 0 0 1 116 0 58 58 0 0 1-116 0Zm-9 0a67 67 0 0 1 134 0 67 67 0 0 1-134 0Z",
-                "stroke": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "stroke-width": "1.6",
-                "stroke-opacity": ".15"
-              }
-            }
-          ]
-        },
-        "waves": {
-          "elements": [
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 74c20-14 38-12 56-4s30 8 44-4v34H0Z",
-                "fill": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "fill-opacity": ".05"
-              }
-            },
-            {
-              "name": "path",
-              "type": "element",
-              "attributes": {
-                "d": "M0 74c20-14 38-12 56-4s30 8 44-4M0 81c20-14 38-12 56-4s30 8 44-4M0 88c20-14 38-12 56-4s30 8 44-4M0 95c20-14 38-12 56-4s30 8 44-4M0 102c20-14 38-12 56-4s30 8 44-4M0 109c20-14 38-12 56-4s30 8 44-4",
-                "stroke": {
-                  "type": "color",
-                  "name": "text"
-                },
-                "stroke-width": "1.6",
-                "stroke-opacity": ".15"
-              }
-            }
-          ]
-        }
-      }
-    },
     "letters": {
       "width": 100,
       "height": 100,
@@ -661,31 +121,571 @@
           "weight": 0
         }
       }
+    },
+    "lines": {
+      "width": 100,
+      "height": 100,
+      "variants": {
+        "base": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "0",
+                "cy": "100",
+                "r": "67",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".05"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M-13 100a13 13 0 0 1 26 0 13 13 0 0 1-26 0Zm-9 0a22 22 0 0 1 44 0 22 22 0 0 1-44 0Zm-9 0a31 31 0 0 1 62 0 31 31 0 0 1-62 0Zm-9 0a40 40 0 0 1 80 0 40 40 0 0 1-80 0Zm-9 0a49 49 0 0 1 98 0 49 49 0 0 1-98 0Zm-9 0a58 58 0 0 1 116 0 58 58 0 0 1-116 0Zm-9 0a67 67 0 0 1 134 0 67 67 0 0 1-134 0Z",
+                "stroke": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "stroke-width": "1.6",
+                "stroke-opacity": ".15"
+              }
+            }
+          ]
+        },
+        "corner": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "100",
+                "cy": "0",
+                "r": "67",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".05"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M87 0a13 13 0 0 1 26 0 13 13 0 0 1-26 0Zm-9 0a22 22 0 0 1 44 0 22 22 0 0 1-44 0Zm-9 0a31 31 0 0 1 62 0 31 31 0 0 1-62 0Zm-9 0a40 40 0 0 1 80 0 40 40 0 0 1-80 0Zm-9 0a49 49 0 0 1 98 0 49 49 0 0 1-98 0Zm-9 0a58 58 0 0 1 116 0A58 58 0 0 1 42 0Zm-9 0a67 67 0 0 1 134 0A67 67 0 0 1 33 0Z",
+                "stroke": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "stroke-width": "1.6",
+                "stroke-opacity": ".15"
+              }
+            }
+          ]
+        },
+        "levels": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 70h100v30H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".05"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 70h100M0 77h100M0 84h100M0 91h100M0 98h100",
+                "stroke": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "stroke-width": "1.6",
+                "stroke-opacity": ".15"
+              }
+            }
+          ]
+        },
+        "rise": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M62 0h38v100H28Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".05"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M62 0 28 100M71 0 37 100M80 0 46 100M89 0 55 100M98 0 64 100m36-79.41L73 100m27-52.94L82 100m18-26.47L91 100",
+                "stroke": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "stroke-width": "1.6",
+                "stroke-opacity": ".15"
+              }
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m0 96 100-62v66H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".05"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m0 96 100-62M8.06 100 100 43m-77.42 57L100 52m-62.9 48L100 61m-48.39 39L100 70m-33.87 30L100 79m-19.35 21L100 88m-4.84 12 4.84-3",
+                "stroke": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "stroke-width": "1.6",
+                "stroke-opacity": ".15"
+              }
+            }
+          ]
+        },
+        "waves": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 74c20-14 38-12 56-4s30 8 44-4v34H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".05"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 74c20-14 38-12 56-4s30 8 44-4M0 81c20-14 38-12 56-4s30 8 44-4M0 88c20-14 38-12 56-4s30 8 44-4M0 95c20-14 38-12 56-4s30 8 44-4M0 102c20-14 38-12 56-4s30 8 44-4M0 109c20-14 38-12 56-4s30 8 44-4",
+                "stroke": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "stroke-width": "1.6",
+                "stroke-opacity": ".15"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "pattern": {
+      "width": 100,
+      "height": 100,
+      "variants": {
+        "lines": {
+          "elements": [
+            {
+              "name": "lines",
+              "type": "component"
+            }
+          ],
+          "weight": 3
+        },
+        "planes": {
+          "elements": [
+            {
+              "name": "planes",
+              "type": "component"
+            }
+          ],
+          "weight": 7
+        }
+      }
+    },
+    "planes": {
+      "width": 100,
+      "height": 100,
+      "variants": {
+        "base": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "0",
+                "cy": "100",
+                "r": "68",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "bases": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "0",
+                "cy": "100",
+                "r": "82",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "0",
+                "cy": "100",
+                "r": "50",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "columns": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M36 0h64v100H36Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M68 0h32v100H68Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "corner": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "100",
+                "cy": "0",
+                "r": "68",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "corners": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "100",
+                "cy": "0",
+                "r": "82",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "100",
+                "cy": "0",
+                "r": "50",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "descent": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m0 34 100 62v4H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "fold": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 0h100L0 100Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "hills": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "10",
+                "cy": "118",
+                "r": "68",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "98",
+                "cy": "124",
+                "r": "66",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "horizon": {
+          "elements": [
+            {
+              "name": "circle",
+              "type": "element",
+              "attributes": {
+                "cx": "50",
+                "cy": "134",
+                "r": "80",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "levels": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 36h100v64H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M0 68h100v32H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "rise": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M62 0h38v100H28Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "rises": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M48 0h52v100H14Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "M82 0h18v100H48Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "slope": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m0 96 100-62v66H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        },
+        "slopes": {
+          "elements": [
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m0 78 100-62v84H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            },
+            {
+              "name": "path",
+              "type": "element",
+              "attributes": {
+                "d": "m0 112 100-62v50H0Z",
+                "fill": {
+                  "type": "color",
+                  "name": "text"
+                },
+                "fill-opacity": ".09"
+              }
+            }
+          ]
+        }
+      }
     }
   },
   "colors": {
     "background": {
       "values": [
-        "#5a1627",
-        "#813a30",
-        "#884200",
-        "#0f3e02",
         "#00633f",
-        "#164036",
         "#016374",
         "#0a5a9a",
-        "#323843",
+        "#0f3e02",
+        "#164036",
         "#25347e",
+        "#323843",
         "#481e52",
+        "#5a1627",
         "#6f4c59",
-        "#ffe4e1",
-        "#fee7ce",
-        "#d6ceaf",
-        "#c2d3c2",
+        "#813a30",
+        "#884200",
         "#b9d3da",
-        "#e8ebf1",
+        "#c2d3c2",
         "#c5ccea",
-        "#f6e3ff"
+        "#d6ceaf",
+        "#e8ebf1",
+        "#f6e3ff",
+        "#fee7ce",
+        "#ffe4e1"
       ]
     },
     "text": {
