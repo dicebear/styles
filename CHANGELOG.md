@@ -15,6 +15,12 @@ Versions track the DiceBear release line.
 
 ### Added
 
+- **New style: Birds.** One bird seen from the side, on a branch, a fence, a
+  wire or one of seven other perches. There are 5 bodies, 9 wings, 8 tails, 10
+  beaks and 6 crests. The breast can have a pattern such as bars or flecks, the
+  head a marking such as a cap or a mask. All birds look friendly. The smiling
+  eye hides the marking on the head with `hides`, so the style needs DiceBear
+  11.2. Hand-authored, CC0 1.0.
 - **New style: Jonna Bots.** A robot from the shoulders up, in the look of
   Jonna. The head is a machine such as a radio, a toaster or an oven, turned
   slightly to the left, and the face sits on a plate or screen in a second

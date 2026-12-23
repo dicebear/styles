@@ -36,6 +36,7 @@ all = [
   "big-ears",
   "big-ears-neutral",
   "big-smile",
+  "birds",
   "blobs",
   "bottts",
   "bottts-neutral",
@@ -109,6 +110,7 @@ bears = []
 big-ears = []
 big-ears-neutral = []
 big-smile = []
+birds = []
 blobs = []
 bottts = []
 bottts-neutral = []

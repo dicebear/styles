@@ -67,6 +67,9 @@ var BigEarsNeutral string
 //go:embed src/big-smile.json
 var BigSmile string
 
+//go:embed src/birds.json
+var Birds string
+
 //go:embed src/blobs.json
 var Blobs string
 
@@ -273,6 +276,8 @@ func Get(name string) (string, bool) {
 		return BigEarsNeutral, true
 	case "big-smile":
 		return BigSmile, true
+	case "birds":
+		return Birds, true
 	case "blobs":
 		return Blobs, true
 	case "bottts":
@@ -414,6 +419,7 @@ func All() []string {
 		"big-ears",
 		"big-ears-neutral",
 		"big-smile",
+		"birds",
 		"blobs",
 		"bottts",
 		"bottts-neutral",

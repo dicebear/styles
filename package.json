@@ -53,6 +53,10 @@
       "types": "./dist/big-smile.min.json",
       "default": "./dist/big-smile.min.json"
     },
+    "./birds.json": {
+      "types": "./dist/birds.min.json",
+      "default": "./dist/birds.min.json"
+    },
     "./blobs.json": {
       "types": "./dist/blobs.min.json",
       "default": "./dist/blobs.min.json"
