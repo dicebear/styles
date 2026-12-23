@@ -1,6 +1,6 @@
 {
   "name": "@dicebear/styles",
-  "version": "11.2.0",
+  "version": "11.2.1",
   "description": "Definition files of the DiceBear avatar styles.",
   "keywords": [
     "avatar",
@@ -144,6 +144,10 @@
     "./initials.json": {
       "types": "./dist/initials.min.json",
       "default": "./dist/initials.min.json"
+    },
+    "./jonna-bots.json": {
+      "types": "./dist/jonna-bots.min.json",
+      "default": "./dist/jonna-bots.min.json"
     },
     "./jonna-kids.json": {
       "types": "./dist/jonna-kids.min.json",

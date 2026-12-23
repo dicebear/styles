@@ -1,6 +1,6 @@
 [package]
 name = "dicebear-styles"
-version = "11.2.0"
+version = "11.2.1"
 edition = "2021"
 description = "Definition files of the DiceBear avatar styles."
 repository = "https://github.com/dicebear/styles"
@@ -60,6 +60,7 @@ all = [
   "initial-face",
   "initials",
   "jonna",
+  "jonna-bots",
   "jonna-kids",
   "landscape",
   "line-face",
@@ -132,6 +133,7 @@ identicon = []
 initial-face = []
 initials = []
 jonna = []
+jonna-bots = []
 jonna-kids = []
 landscape = []
 line-face = []

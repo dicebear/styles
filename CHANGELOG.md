@@ -15,11 +15,37 @@ Versions track the DiceBear release line.
 
 ### Added
 
+- **New style: Jonna Bots.** A robot from the shoulders up, in the look of
+  Jonna. The head is a machine such as a radio, a toaster or an oven, turned
+  slightly to the left, and the face sits on a plate or screen in a second
+  color. There are 13 heads, 18 pairs of eyes, 14 mouths and 15 attachments for
+  the top of the head, from antennas to a propeller. Most faces are friendly.
+  About 9 % have sad, worried or cross features, and `mood:positive` leaves them
+  out. Some eyes hide the brows with `hides`, so the style needs DiceBear 11.2.
+  Hand-authored, CC0 1.0.
 - **Jonna and Jonna Kids:** A skullcap, a brimless cap with a narrow band that
   sits on the crown and leaves the hair at the temples visible. Caps of this
   shape are worn across many cultures. `hairVariant: ['skullcap']` picks it.
   It joins the hair pool with the usual weight, so about 37 % of the Jonna
   avatars and 41 % of the Jonna Kids avatars pick different hair than before.
+
+## [11.2.1] - 2026-12-20
+
+A patch release that redraws the turban in Jonna and Jonna Kids. Both styles
+still need the same DiceBear versions as in 11.2.0.
+
+### Fixed
+
+Only the avatars that wear a turban look different, about 2.4 % in Jonna and
+1.5 % in Jonna Kids, and on those only the turban changes. Every seed still
+picks the same variants.
+
+- **Jonna and Jonna Kids:** The turban was drawn with pleats that met in a peak
+  at the front, the shape of a dastar, and in Jonna Kids it had a knot on top
+  like a patka. Both belong to one faith, while the two styles stick to headwear
+  that is worn across many cultures. The turban is now a wrapped one: three
+  layers of cloth round the head, slightly tilted, with a tucked end at the
+  left temple. The variant name, weight and tags stay the same.
 
 ## [11.2.0] - 2026-12-02
 

@@ -141,6 +141,9 @@ pub const INITIALS: &str = include_str!("src/initials.json");
 #[cfg(feature = "jonna")]
 pub const JONNA: &str = include_str!("src/jonna.json");
 
+#[cfg(feature = "jonna-bots")]
+pub const JONNA_BOTS: &str = include_str!("src/jonna-bots.json");
+
 #[cfg(feature = "jonna-kids")]
 pub const JONNA_KIDS: &str = include_str!("src/jonna-kids.json");
 
@@ -320,6 +323,8 @@ pub fn get(name: &str) -> Option<&'static str> {
         "initials" => Some(INITIALS),
         #[cfg(feature = "jonna")]
         "jonna" => Some(JONNA),
+        #[cfg(feature = "jonna-bots")]
+        "jonna-bots" => Some(JONNA_BOTS),
         #[cfg(feature = "jonna-kids")]
         "jonna-kids" => Some(JONNA_KIDS),
         #[cfg(feature = "landscape")]
@@ -468,6 +473,8 @@ pub fn all() -> Vec<&'static str> {
     v.push("initials");
     #[cfg(feature = "jonna")]
     v.push("jonna");
+    #[cfg(feature = "jonna-bots")]
+    v.push("jonna-bots");
     #[cfg(feature = "jonna-kids")]
     v.push("jonna-kids");
     #[cfg(feature = "landscape")]
