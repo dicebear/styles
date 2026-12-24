@@ -57,8 +57,8 @@ Versions track the DiceBear release line.
 
 ### Changed
 
-- **Jonna and Jonna Kids:** The new variants join the existing ones, so about
-  97 % of the Jonna avatars and 82 % of the Jonna Kids avatars look different
+- **Jonna and Jonna Kids:** With the new variants and the redrawn mouths, about
+  97 % of the Jonna avatars and 89 % of the Jonna Kids avatars look different
   than in 11.2.1. Sad, worried or cross features now show up on about 6 % of the
   avatars in both styles, up from 4 % and 3 %. `mood:positive` still leaves them
   out.
@@ -85,6 +85,13 @@ Versions track the DiceBear release line.
   and with it the option `initialsVariant`. It switched the tint of the letters
   off, and there is no tint any more. `lettersVariant`, `textColor`,
   `fontFamily` and `fontWeight` stay.
+
+### Fixed
+
+- **Jonna and Jonna Kids:** Some open mouths ended in sharp corners, while every
+  other line of the face ends round. This affected `laugh` and `open` in both
+  styles, `cheer` in Jonna, and `gap` and `teeth` in Jonna Kids. Their corners
+  are now as round as those of `grin`.
 
 ## [11.2.1] - 2026-12-20
 
