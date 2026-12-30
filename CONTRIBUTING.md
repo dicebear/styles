@@ -12,7 +12,8 @@ in the [`@dicebear/schema`](https://github.com/dicebear/schema) package.
 - Fixing a typo, a color, or a geometry bug in an existing style: open a
   pull request directly.
 - Proposing a brand-new avatar style: open an issue before you do the work
-  so we can align on scope, license, and naming.
+  so we can align on scope, license, and naming. If you made it with AI, read
+  [Styles made with AI](#styles-made-with-ai) first.
 - Security issues go privately to <contact@dicebear.com>, never into
   a public issue.
 - Contributors follow the
@@ -109,6 +110,19 @@ a peak, covers the hair in one particular way or sits in one particular spot.
 Both styles are CC0. A version with a specific piece can be published as a
 style of its own, and it works with the DiceBear library as a custom
 definition.
+
+## Styles made with AI
+
+You can propose a style that was made with the help of AI. It has to meet two
+conditions:
+
+1. It must not be obvious from the artwork that it came from an AI. The
+   maintainers judge this, and their decision is final.
+2. A style made entirely by AI is released under
+   [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) is only possible
+   if a substantial part of the artwork was made by a human and AI was only
+   used to refine it and turn it into a DiceBear avatar style.
 
 ## Licensing
 
